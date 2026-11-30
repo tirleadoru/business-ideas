@@ -22,19 +22,21 @@ You are checking one pack of a word-search game. Each topic has 16–18 English�
 - CÂRD for any group of animals of one kind, mammals too (DEX: «grup mare de animale sau de păsări, de pești de același fel»), e.g. HERD=CÂRD for deer.
 - Answers of two or three words (they are joined in the grid, spaced in the list; e.g. PASĂRE DE FERMĂ). Dashes only where the dictionary writes them (T-SHIRT, FLOAREA-SOARELUI, PEȘTE-SPADĂ); flag an invented dashed name or a dash the dictionary doesn't use.
 - Pack or topic titles with "and" / "și" (fine when there isn't content for two).
+- A word shown with "+" after a topic's list is a Romanian-only extra (no English partner by design). Do not flag it as missing English.
+- A topic with 16 pairs plus a "+" extra is complete: Learn needs 16 shared words, there is no 17-word rule.
+- Apostrophes in the shown text (MOTHER'S DAY); the grid uses letters only.
 - A word whose link to the topic needs explaining but is true and interesting (COLONEL in Mustaches): instead of replacing it, you may propose a short "why here" line for its word card (see Format).
 
 **Flag these:**
-- A word shown with "+" after a topic's list is a Romanian-only extra (no English partner by design). Do not flag it as missing English.
 
 1. **Wrong or loose translation**: the Romanian means something else or something wider (NUFERI = water lilies, not lily pads). Check DEX/dexonline for spelling (DOOM forms) and meaning.
 2. **Different kind of word**: noun must pair with noun, verb with verb, adjective with adjective (JOG = ALERGARE is wrong: verb vs noun).
 3. **Romanian verbs in the "it does" form** (present, 3rd person, no "se"): CLIMB = CAȚĂRĂ, SNIFF = ADULMECĂ. English verbs in the base form (PEEL = COJEȘTE, not PEELS); flag an English -S verb only in packs not yet audited. Dog commands are commands: SIT = ȘEZI, FETCH = APORT, HEEL = LA PICIOR.
 4. **Dictionary form**: adjectives masculine (TABBY = TIGRAT), except breed names agreeing with the animal (PERSANĂ). Nouns without the article (MAI, not MAIUL). Plural only when the English is plural, and both sides the same number.
-5. **Same thing twice in one topic**: the same word in two forms (singular and plural: VENTUZĂ and VENTUZE) or a plain duplicate of one thing (FETCH and RETRIEVE; CALF and CALVES). Synonyms are FINE and must not be flagged (CLEVER=ISTEȚ and INTELLIGENT=INTELIGENT, CALM and RELAXED): they teach two words. A verb and a noun from one root are fine too (SING=CÂNTĂ, SONG=CÂNTEC; DONEAZĂ / DONAȚIE; REPARĂ / REPARAȚIE; ERODEAZĂ / EROZIUNE), unless it is a word (verb or noun) with its own -are/-ire noun (EVACUEAZĂ / EVACUARE, RECICLEAZĂ / RECICLARE, FRÂNĂ / FRÂNARE, ECHILIBRU / ECHILIBRARE): then flag it. A verb with its participle (SCRIE / SCRIS, GĂSEȘTE / GĂSIT) or an -are noun with an -at adjective (REZERVARE / REZERVAT) is fine: do not flag.
+5. **Same thing twice in one topic**: the same word in two forms (singular and plural: VENTUZĂ and VENTUZE) or a plain duplicate of one thing (FETCH and RETRIEVE; CALF and CALVES). Synonyms are FINE and must not be flagged (CLEVER=ISTEȚ and INTELLIGENT=INTELIGENT, CALM and RELAXED): they teach two words. A verb and a noun from one root are fine too (SING=CÂNTĂ, SONG=CÂNTEC; DONEAZĂ / DONAȚIE; REPARĂ / REPARAȚIE; ERODEAZĂ / EROZIUNE), unless it is a word (verb or noun) with its own -are/-ire noun (EVACUEAZĂ / EVACUARE, RECICLEAZĂ / RECICLARE, FRÂNĂ / FRÂNARE, ECHILIBRU / ECHILIBRARE): then flag it. A verb with its participle (SCRIE / SCRIS, GĂSEȘTE / GĂSIT), a noun with a participle (CÂNTAR / CÂNTĂRIT), an -are noun with an -at adjective (REZERVARE / REZERVAT) or an adjective with a noun (ȚEPOS / ȚEPI, LUMINĂ / LUMINOS) is fine: do not flag.
 6. **One word inside another in the same topic**, forwards or backwards, in either language (APORT inside APORTEAZĂ, BEE inside BUMBLEBEE). Those two can't share a grid. It means one WHOLE word inside another; two words that only share a part are fine (PISICĂ NEAGRĂ and UȘIȚĂ DE PISICĂ).
 7. **Fit with the topic**: a word that doesn't belong to the topic's subject, or is so generic it could be anywhere.
-8. **US English only**: flag UK words and spellings (COLOUR, TRAINERS for sneakers, TAP for faucet).
+8. **US English only**: flag UK words and spellings (COLOUR, TRAINERS for sneakers, TAP for faucet), in words and in shelf, pack and topic titles (COZY, not COSY).
 9. **Spelling**: ș and ț with the comma below (never ş ţ); correct diacritics. Only Romanian letters in the Romanian word (A–Z, Ă Â Î Ș Ț): foreign letters like É or Ü are a problem (NAZARÉ → NAZARE). K, Q, W and Y ARE Romanian letters (the alphabet has 31), so WESTERN, COWBOY, KIWI are fine.
 10. **Consistency**: if you know the same English word is translated differently elsewhere in the pack, say which form is better.
 
