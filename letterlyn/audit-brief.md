@@ -11,6 +11,7 @@ You are checking one pack of a word-search game. Each topic has 16–18 English�
 - PRĂBUȘIRE also means a sudden decline (figurative), e.g. a population crash.
 - An English uncountable noun (FRUIT, STRAW, LUGGAGE) may pair with the Romanian plural when that's how Romanian says it (FRUCTE, PAIE, BAGAJE), as long as the topic makes the meaning obvious (Fruit salad, Straw hats); FRUIT = FRUCT when it means a single fruit or fruit in general.
 - English plural-only tools (SCISSORS, PLIERS, TWEEZERS, NAIL CLIPPERS) pair with the Romanian singular (FOARFECĂ, CLEȘTE, PENSETĂ, UNGHIERĂ): one tool on both sides.
+- English material adjectives pair with the Romanian "de" + material: WOODEN=DE LEMN, EARTHEN=DE PĂMÂNT (as in «lingură de lemn»). This is our standard form; do not propose DIN LEMN (also a phrase) or LEMNOS (means woody).
 - DOVE = PORUMBEL in its symbolic sense (peace, Noah, weddings); TURTURICĂ is the turtle dove.
 - LETTUCE may be SALATĂ, SALATĂ VERDE or LĂPTUCĂ (all correct; LĂPTUCĂ avoids confusion with salad).
 - MEDITERANEEAN (double E) is the official DOOM 3 spelling; MEDITERANEAN is only an older variant.
