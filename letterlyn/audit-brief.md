@@ -15,7 +15,7 @@ You are checking one pack of a word-search game. Each topic has 16–18 English�
 - NUME is the same in singular and plural (un nume, două nume), so NAMES=NUME is correct.
 - YALĂ is the official spelling (not IALĂ).
 - GALOSHES is US English (rubber overshoes).
-- ICE AX and PICKAX are the US spellings (ICE AXE, PICKAXE are UK).
+- PICKAXE and ICE AXE are our spellings (the forms people actually use; PICKAX and ICE AX are dictionary variants).
 - LEU-DE-MARE and CĂLUȚ-DE-MARE are hyphenated (DOOM 3).
 - HOTDOG is written as one word in Romanian (DOOM 3).
 - ARCHAEOLOGY is the main US spelling (ARCHEOLOGY is a variant).
