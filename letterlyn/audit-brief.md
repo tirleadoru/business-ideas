@@ -13,6 +13,7 @@ You are checking one pack of a word-search game. Each topic has 16–18 English�
 - English plural-only tools and clothes (SCISSORS, PLIERS, TWEEZERS, NAIL CLIPPERS, PAJAMAS) pair with the Romanian singular (FOARFECĂ, CLEȘTE, PENSETĂ, UNGHIERĂ, PIJAMA): one thing on both sides.
 - English material adjectives pair with the Romanian "de" + material: WOODEN=DE LEMN, EARTHEN=DE PĂMÂNT (as in «lingură de lemn»). This is our standard form; do not propose DIN LEMN (also a phrase) or LEMNOS (means woody).
 - NUME is the same in singular and plural (un nume, două nume), so NAMES=NUME is correct.
+- YALĂ is the official spelling (not IALĂ).
 - DOVE = PORUMBEL in its symbolic sense (peace, Noah, weddings); TURTURICĂ is the turtle dove.
 - LETTUCE may be SALATĂ, SALATĂ VERDE or LĂPTUCĂ (all correct; LĂPTUCĂ avoids confusion with salad).
 - MEDITERANEEAN (double E) is the official DOOM 3 spelling; MEDITERANEAN is only an older variant.
