@@ -15,6 +15,9 @@ You are checking one pack of a word-search game. Each topic has 16–18 English�
 - NUME is the same in singular and plural (un nume, două nume), so NAMES=NUME is correct.
 - YALĂ is the official spelling (not IALĂ).
 - GALOSHES is US English (rubber overshoes).
+- ICE AX is the US spelling (ICE AXE is UK).
+- LEU-DE-MARE and CĂLUȚ-DE-MARE are hyphenated (DOOM 3).
+- HOTDOG is written as one word in Romanian (DOOM 3).
 - DOVE = PORUMBEL in its symbolic sense (peace, Noah, weddings); TURTURICĂ is the turtle dove.
 - LETTUCE may be SALATĂ, SALATĂ VERDE or LĂPTUCĂ (all correct; LĂPTUCĂ avoids confusion with salad).
 - MEDITERANEEAN (double E) is the official DOOM 3 spelling; MEDITERANEAN is only an older variant.
