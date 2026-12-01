@@ -138,7 +138,7 @@ All content lives in the database and reaches the apps **only through the API**.
 3. **Content only through the API, saved on the phone.** The app bundles only the launch packs as a starter, in the same format and store as synced content (§7), and syncs each new publish.
 4. **Two roles from the start:** admin and content editor (§5). Doru will create editors early.
 
-## 9. Tech stack (Doru, 2026-12-01)
+## 9. Tech stack (proposed 2026-12-01, waiting for Doru)
 
 - **Everything in TypeScript, in the existing monorepo.**
 - **Rule engine:** `packages/content`, shared by the CLI, the admin API and the tests.
