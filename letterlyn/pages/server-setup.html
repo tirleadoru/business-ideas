@@ -173,7 +173,7 @@
       ['c-mon-1', 'Lightsail alarm by email: CPU above 80%'],
       ['c-mon-3', 'Lightsail alarm by email: disk above 80%'],
       ['c-mon-2', 'Free uptime check (for example UptimeRobot) on <code>https://api.letterlyn.com/health</code>, once M2 is deployed'] ] },
-    { n: 12, title: 'Admin and content', tag: 'admin', note: 'The admin runs on this same server: a second Node program next to the player API, plus a folder with the admin site. Nothing new to buy. Ready-made files come in <code>apps/admin-api/deploy/</code> when the admin is built.',
+    { n: 12, title: 'Admin and content', tag: 'admin', note: 'The admin runs on this same server: a second Node program next to the player API, plus a folder with the admin site. Nothing new to buy. Ready-made files and exact commands: <code>apps/admin-api/deploy/README.md</code> in the letterlyn repo (services, env template, nginx, sudoers, first deploy, first admin invite).',
       table: [['Site', 'Points to'], ['<code>secure.letterlyn.com</code>', '<code>/</code> → <code>/srv/letterlyn/www/secure</code> (index.html for every page path); <code>/api/</code> → <code>127.0.0.1:3002</code>'], ['<code>staging-secure.letterlyn.com</code>', 'The same with <code>secure-staging</code> and port <code>3003</code>'], ['<code>api.letterlyn.com/content/</code>', '<code>/srv/letterlyn/content</code>: static files, gzip, long cache for versioned files, no cache for <code>manifest.json</code> (staging: <code>content-staging</code>)']],
       items: [
       ['c-adm-dns', 'DNS: <code>secure.letterlyn.com</code> and <code>staging-secure.letterlyn.com</code> → the static IP'],
@@ -191,7 +191,7 @@
       ['c-adm-rate', 'Login rate limit: nginx <code>limit_req</code> on <code>/api/auth/</code>, about 5 per minute per IP'],
       ['c-adm-py', '<code>python3</code> present (already on Ubuntu 24.04): publishing runs the second checker with it, standard library only'],
       ['c-adm-backup', 'Backups include the two content databases and <code>/srv/letterlyn/content</code>; one restore test (the content database is the only copy of the editors\' work)'],
-      ['c-adm-cf', 'Decide with Doru: Cloudflare Access in front of <code>secure.letterlyn.com</code> (free up to 50 users; needs the DNS on Cloudflare). Tick once decided either way'] ] }
+      ['c-adm-files', 'Installed the ready-made files from <code>apps/admin-api/deploy/</code>: both services enabled, both env files (own <code>TOTP_KEY</code> each, saved in the password manager), new sudoers, <code>letterlyn-admin.conf</code> + the <code>/content/</code> update in <code>letterlyn.conf</code>, <code>nginx -t</code> OK, certificate for both names'], ['c-adm-deploy', 'First deploy works: <code>npm run deploy:admin-staging</code>, then <code>npm run deploy:admin</code>; both sites open the sign-in page'], ['c-adm-invite', 'First admin invite made on the server (<code>invite.mjs</code>, README step 6) and sent to Doru privately; Doru signed in with 2FA'], ['c-adm-cf', 'Decide with Doru: Cloudflare Access in front of <code>secure.letterlyn.com</code> (free up to 50 users; needs the DNS on Cloudflare). Tick once decided either way'] ] }
   ];
 
   var stepsEl = document.getElementById('steps');
