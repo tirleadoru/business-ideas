@@ -150,6 +150,40 @@ All content lives in the database and reaches the apps **only through the API**.
   - The **wordfill tools** (`apply_decisions.py`, `trim_variety.py`, `mark_audited.py`) are replaced by admin features and retired.
   - The **pool and rating scripts** stay as offline tools only for as long as bulk drafting still uses them.
 
+### Security (proposed 2026-12-01)
+
+What needs protecting: **player data** (accounts, saves, purchases) and **admin access** (whoever gets in can change content for every player). The published content itself is public by design, since every phone downloads it, so drafts, flags and logs never go into it.
+
+- **Server** (already in server-setup.md): only 80/443 open; SSH only from Remus's and Doru's IPs with keys; automatic security updates; no source code on the server.
+- **Database:**
+  - MariaDB listens only inside the server, never on the internet.
+  - **Separate database users:** the player API can't read admin tables (accounts, passwords, logs, drafts). The admin API gets only what it needs.
+- **Admin is separated:**
+  - its own process and host (`secure.letterlyn.com`);
+  - none of its routes exist on `api.letterlyn.com`.
+  - Optional extra layer: Cloudflare Access (free for up to 50 users) in front of it, so nobody can even reach the login page without passing Cloudflare's own sign-in first.
+- **Login:**
+  - passwords hashed with argon2id;
+  - **2FA required for everyone** (TOTP + backup codes);
+  - lockout after 5 tries;
+  - 8 h sessions in secure cookies (httpOnly, Secure, SameSite=Strict) with CSRF protection;
+  - single-use invite links that expire in 48 h;
+  - an admin can end any user's sessions.
+- **Permissions checked on the server for every request**, not just hidden in the UI. An editor's request to lock or publish is refused by the API itself.
+- **Requests:**
+  - every input validated;
+  - database queries always parameterized (as the current API already does);
+  - body size limits and rate limits (already in the API).
+- **Site headers:** HTTPS only, HSTS, a strict Content Security Policy on the admin site, no third-party scripts in the admin.
+- **Secrets:** only in env files on the server, never in git; secret scanning on the repos; dependency versions pinned (already the case); `npm audit` in CI.
+- **Logs:**
+  - every admin action in the change log with who and when;
+  - failed logins and lockouts logged;
+  - an alert on repeated failures.
+- **Backups:** encrypted snapshots, plus a real restore test (still open in server-setup.md).
+- **Collect little:** player accounts store only what the game needs (no emails where a sign-in provider ID is enough), which also fits the kids policy.
+- **Before launch:** a security review of the code (`/security-review`), and a check of the live admin from outside.
+
 ## 10. Order of work
 
 1. **Rule engine** in TypeScript + parity test with today's checker. `check-all` keeps working, and nothing changes for Doru.
