@@ -1,6 +1,6 @@
 # Design note: content database, rule engine, admin
 
-Status: **draft for Doru's approval** (2026-12-01). Nothing here is built yet.
+Status: **approved by Doru 2026-12-01** (answers in §8). Nothing here is built yet.
 
 ## 1. Why
 
@@ -84,7 +84,19 @@ The same card shows in every topic that uses the word, so BAT=LILIAC is written 
 4. **Flags:** the auditor's comments and Doru's notes go on the exact word or topic. Resolving a flag means a change, or "keep" with a reason.
 5. **Publish:** full rule check + second checker + self-test, then a versioned content file per language. Each publish is also exported as JSON into git, for history and backup.
 
-**Roles:** for now, admin (everything). Later, an **editor** role for native-speaker checkers: they can edit and flag, but not unlock or publish.
+**Roles (both built from the start; Doru, 2026-12-01):**
+
+| | Admin | Content editor |
+|---|---|---|
+| Browse everything, see issues | yes | yes |
+| Edit words, why lines, cards in **unlocked** packs (rules run on save) | yes | yes |
+| Add and resolve flags, mark a pack "checked by me" | yes | yes |
+| Approve cards (draft → approved) | yes | yes, logged with their name |
+| Lock / unlock packs | yes | no: they ask with a flag |
+| Publish content | yes | no |
+| Create and disable users | yes | no |
+
+Every account uses the same login rules (password + TOTP 2FA, lockout, 8 h sessions). Doru creates editors with an invite link, and the editor sets their password and 2FA on first login. Every change shows who made it.
 
 ## 6. Until the admin exists: JSON stays the source
 
@@ -106,20 +118,33 @@ We keep working on the JSON exactly as now, in shapes that import cleanly:
 
 The one-time import reads exactly these files. After that, the database is the source and the JSON is only an export.
 
-## 7. Order of work
+## 7. How content reaches the apps (Doru, 2026-12-01)
 
-1. **Rule engine** in TypeScript + parity test with today's checker. Nothing changes for Doru, and `check-all` keeps working.
-2. **Word-card pilot** on one shelf (Around the House), in JSON. It shows the fields, length and tone, and how we handle words with two meanings.
-3. **Database tables + import** of today's JSON, plus admin v1, read-only: browse, issues, flags.
-4. **Admin editing:** live checks, swap suggestions, lock/unlock, change log.
-5. **Publish:** versioned content files, second checker, JSON export.
-6. **Bulk why lines and cards** for all shelves, imported as drafts and reviewed in the admin. Doru's manual read-through happens there too.
+All content lives in the database and reaches the apps **only through the API**. A word fix never needs a store release.
 
-Steps 1 and 2 don't depend on each other and can start now.
+- **Publish** creates a **content version**:
+  - a small **manifest**: version, list of shelves and packs, a checksum per pack;
+  - one **file per pack**: topics, words, why lines, and the cards for that pack's words.
+- **The app** asks for the manifest on launch and downloads only the packs whose checksum changed. It saves them on the phone and plays from the saved copy, so it works offline after that.
+- **First launch:** the app downloads the manifest plus the packs needed to start, and the rest in the background or when the player opens a shelf.
+- **Size:** today's catalogue (all 8,700 topics, both languages) is 3.5 MB, 1.3 MB compressed. Cards will add several MB, which is why it's per pack, not one big file.
+- **Recommendation: bundle a tiny starter** (a few puzzles of the first pack) inside the app. Everything else comes from the API, as Doru wants. Then a first launch with no internet still plays instead of showing an empty screen, and store reviewers testing offline see a working game. The starter is replaced by the API version on the first sync.
+- **Web build:** the same manifest and pack files, cached by the browser.
 
-## 8. Questions for Doru
+## 8. Decisions (Doru, 2026-12-01)
 
-1. **Cards per sense, shared across topics** (one BAT=LILIAC card everywhere): OK?
-2. **The content section first** in the planned admin site (before players, purchases…), with the same login rules: 2FA, lockout, audit log. OK?
-3. **How the app gets content.** I recommend: the app downloads the published content version, with a copy bundled in each release as fallback, so word fixes don't need a store release. The other option is content only through app releases, which is simpler but slow to fix.
-4. **Editor role** for native-speaker checkers later: wanted, or admin-only for now?
+1. **One card per meaning, shared across topics.** The same word uses the same card wherever the meaning is the same. A word with two meanings gets two cards (BAT=LILIAC, BAT=BÂTĂ).
+2. **The admin comes before any manual content checking.** Reviewing content is the long-running work, so the process must be refined in the admin, not on artifact pages. Build the content section of the admin first.
+3. **Content only through the API, saved on the phone.** The app ships with no content (apart from the tiny starter recommended in §7, if Doru agrees) and syncs each new publish.
+4. **Two roles from the start:** admin and content editor (§5). Doru will create editors early.
+
+## 9. Order of work
+
+1. **Rule engine** in TypeScript + parity test with today's checker. `check-all` keeps working, and nothing changes for Doru.
+2. **Word-card pilot** on one shelf (Around the House), in JSON, alongside step 1. It sets the card fields, length and tone before the cards table is final. Doru looks at it in a simple page; real review starts in the admin.
+3. **Database tables + one-time import** of today's JSON (topics, locks, why lines, pilot cards, pools, ratings, history).
+4. **Admin v1:** login with 2FA, both roles and invites; browse shelf → pack → topic, issues, flags.
+5. **Admin editing:** live rule checks, swap suggestions, lock/unlock with reasons, change log, "checked by" per pack.
+6. **Publish + delivery:** content versions, manifest and per-pack files, the second checker as a gate, the JSON export to git; the API endpoints the app syncs from.
+7. **Bulk why lines and cards** for all shelves, imported as drafts. Then Doru and the editors review in the admin, including the manual read-through.
+8. **The app** switches from its built-in packs to synced content.

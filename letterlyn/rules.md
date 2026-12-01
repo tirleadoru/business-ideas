@@ -180,3 +180,10 @@ If something isn't here, it isn't decided yet: look it up in the plan, or ask.
 
 ## Launch
 - Closed test → soft launch Romania + Ireland (4–6 weeks, with set bars) → worldwide at once. Mainland China out; Vietnam to check (plan §25).
+
+## Content admin and delivery (Doru, 2026-12-01; details in design-content-admin.md)
+- One word card per meaning (EN–RO pair in one sense), shared by every topic using that meaning; two meanings = two cards (BAT=LILIAC, BAT=BÂTĂ). Why lines belong to a word in a topic.
+- All content lives in the database and reaches the apps only through the API; the phone saves it and syncs each new publish (manifest + per-pack files). No store release for content fixes.
+- Manual content checking happens in the admin, never on artifact pages; the admin is built before it starts.
+- Roles: admin (everything) and content editor (edit unlocked packs, cards, why lines, flags; no lock/unlock, publish or user management). Every change is logged with its author.
+- One rule engine for the CLI, admin saves and publish; any issue blocks saving; the second checker gates every publish.
