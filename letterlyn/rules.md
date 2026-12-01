@@ -187,3 +187,5 @@ If something isn't here, it isn't decided yet: look it up in the plan, or ask.
 - Manual content checking happens in the admin, never on artifact pages; the admin is built before it starts.
 - Roles: admin (everything) and content editor (edit unlocked packs, cards, why lines, flags; no lock/unlock, publish or user management). Every change is logged with its author.
 - One rule engine for the CLI, admin saves and publish; any issue blocks saving; the second checker gates every publish.
+- Starter: the launch packs are bundled in the app in the publish format (manifest + per-pack files) and copied into the same on-phone content store as synced content (version 0).
+- Stack: all TypeScript (rule engine in packages/content; admin API = Hono + MariaDB as a separate server entry behind secure.letterlyn.com; admin site = Vite + React). The second checker stays Python on purpose (independent) and gates publish and CI; the wordfill Python tools are retired by the admin.

@@ -128,17 +128,29 @@ All content lives in the database and reaches the apps **only through the API**.
 - **The app** asks for the manifest on launch and downloads only the packs whose checksum changed. It saves them on the phone and plays from the saved copy, so it works offline after that.
 - **First launch:** the app downloads the manifest plus the packs needed to start, and the rest in the background or when the player opens a shelf.
 - **Size:** today's catalogue (all 8,700 topics, both languages) is 3.5 MB, 1.3 MB compressed. Cards will add several MB, which is why it's per pack, not one big file.
-- **Recommendation: bundle a tiny starter** (a few puzzles of the first pack) inside the app. Everything else comes from the API, as Doru wants. Then a first launch with no internet still plays instead of showing an empty screen, and store reviewers testing offline see a working game. The starter is replaced by the API version on the first sync.
+- **Starter in the app (Doru, 2026-12-01): the launch packs** (8 shelves × 5 packs). They're bundled in exactly the same format as a publish: the same manifest and the same per-pack files. On first launch, the app copies them into the same on-phone content store that synced packs use, as content version 0. After that there is one place and one code path for all content, and syncs update or replace the starter packs like any other pack. So a first launch with no internet still plays.
 - **Web build:** the same manifest and pack files, cached by the browser.
 
 ## 8. Decisions (Doru, 2026-12-01)
 
 1. **One card per meaning, shared across topics.** The same word uses the same card wherever the meaning is the same. A word with two meanings gets two cards (BAT=LILIAC, BAT=BÂTĂ).
 2. **The admin comes before any manual content checking.** Reviewing content is the long-running work, so the process must be refined in the admin, not on artifact pages. Build the content section of the admin first.
-3. **Content only through the API, saved on the phone.** The app ships with no content (apart from the tiny starter recommended in §7, if Doru agrees) and syncs each new publish.
+3. **Content only through the API, saved on the phone.** The app bundles only the launch packs as a starter, in the same format and store as synced content (§7), and syncs each new publish.
 4. **Two roles from the start:** admin and content editor (§5). Doru will create editors early.
 
-## 9. Order of work
+## 9. Tech stack (Doru, 2026-12-01)
+
+- **Everything in TypeScript, in the existing monorepo.**
+- **Rule engine:** `packages/content`, shared by the CLI, the admin API and the tests.
+- **Admin API:** Hono + MariaDB, the same stack as `apps/api`, sharing its db code. It's a separate server entry (`apps/admin-api`) on its own port behind `secure.letterlyn.com`, so admin routes are never exposed on the public player API.
+- **Admin site:** `apps/admin`, Vite + React. The admin is mostly tables and forms, and React fits that (and matches the mobile app's React).
+- **Content delivery:** publish writes the manifest and per-pack files. The player API (or nginx, with caching) serves them at `api.letterlyn.com`.
+- **Python:**
+  - The **second checker stays in Python** on purpose: a separate implementation in a different language is what makes it an independent check. It runs as a gate at publish (the server has python3) and in CI, together with the self-test.
+  - The **wordfill tools** (`apply_decisions.py`, `trim_variety.py`, `mark_audited.py`) are replaced by admin features and retired.
+  - The **pool and rating scripts** stay as offline tools only for as long as bulk drafting still uses them.
+
+## 10. Order of work
 
 1. **Rule engine** in TypeScript + parity test with today's checker. `check-all` keeps working, and nothing changes for Doru.
 2. **Word-card pilot** on one shelf (Around the House), in JSON, alongside step 1. It sets the card fields, length and tone before the cards table is final. Doru looks at it in a simple page; real review starts in the admin.
