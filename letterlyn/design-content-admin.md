@@ -138,11 +138,11 @@ All content lives in the database and reaches the apps **only through the API**.
 3. **Content only through the API, saved on the phone.** The app bundles only the launch packs as a starter, in the same format and store as synced content (§7), and syncs each new publish.
 4. **Two roles from the start:** admin and content editor (§5). Doru will create editors early.
 
-## 9. Tech stack (proposed 2026-12-01, waiting for Doru)
+## 9. Tech stack (approved by Doru 2026-12-01)
 
 - **Everything in TypeScript, in the existing monorepo.**
 - **Rule engine:** `packages/content`, shared by the CLI, the admin API and the tests.
-- **Admin API:** Hono + MariaDB, the same stack as `apps/api`, sharing its db code. It's a separate server entry (`apps/admin-api`) on its own port behind `secure.letterlyn.com`, so admin routes are never exposed on the public player API.
+- **Admin API:** Hono + MariaDB, the same stack as `apps/api`, sharing its db code. It's a **separate program on the same server** (`apps/admin-api`, its own systemd service and internal port), reached through nginx at `secure.letterlyn.com`. Admin routes don't exist in the public player API at all. No extra machine and no extra cost; setup steps for Remus are in server-setup.md §12.
 - **Admin site:** `apps/admin`, Vite + React. The admin is mostly tables and forms, and React fits that (and matches the mobile app's React).
 - **Content delivery:** publish writes the manifest and per-pack files. The player API (or nginx, with caching) serves them at `api.letterlyn.com`.
 - **Python:**
@@ -150,16 +150,16 @@ All content lives in the database and reaches the apps **only through the API**.
   - The **wordfill tools** (`apply_decisions.py`, `trim_variety.py`, `mark_audited.py`) are replaced by admin features and retired.
   - The **pool and rating scripts** stay as offline tools only for as long as bulk drafting still uses them.
 
-### Security (proposed 2026-12-01)
+### Security (approved by Doru 2026-12-01)
 
 What needs protecting: **player data** (accounts, saves, purchases) and **admin access** (whoever gets in can change content for every player). The published content itself is public by design, since every phone downloads it, so drafts, flags and logs never go into it.
 
 - **Server** (already in server-setup.md): only 80/443 open; SSH only from Remus's and Doru's IPs with keys; automatic security updates; no source code on the server.
 - **Database:**
   - MariaDB listens only inside the server, never on the internet.
-  - **Separate database users:** the player API can't read admin tables (accounts, passwords, logs, drafts). The admin API gets only what it needs.
+  - **Content and admin data live in their own database** (`letterlyn_content_prod`), with its own user. The player API's user has no access to it at all: no admin accounts, passwords, logs or drafts.
 - **Admin is separated:**
-  - its own process and host (`secure.letterlyn.com`);
+  - its own program on the same server, with its own address (`secure.letterlyn.com`);
   - none of its routes exist on `api.letterlyn.com`.
   - Optional extra layer: Cloudflare Access (free for up to 50 users) in front of it, so nobody can even reach the login page without passing Cloudflare's own sign-in first.
 - **Login:**
