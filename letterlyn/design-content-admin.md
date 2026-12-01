@@ -186,6 +186,9 @@ What needs protecting: **player data** (accounts, saves, purchases) and **admin 
 
 ## 10. Order of work
 
+**Progress:** step 1 done 2026-12-01: `packages/content/src/rules` (checkCatalog, checkChange, suggest). Parity with the old checker is proven on the real catalogue in 5 modes and on 34 planted breaks (`scripts/rules-parity.py`; the old script stays in `scripts/legacy/` until we retire it). 9 engine tests in check-all; a save check takes ~0.5 s.
+
+
 1. **Rule engine** in TypeScript + parity test with today's checker. `check-all` keeps working, and nothing changes for Doru.
 2. **Word-card pilot** on one shelf (Around the House), in JSON, alongside step 1. It sets the card fields, length and tone before the cards table is final. Doru looks at it in a simple page; real review starts in the admin.
 3. **Database tables + one-time import** of today's JSON (topics, locks, why lines, pilot cards, pools, ratings, history).
