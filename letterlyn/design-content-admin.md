@@ -142,7 +142,7 @@ All content lives in the database and reaches the apps **only through the API**.
 
 - **Everything in TypeScript, in the existing monorepo.**
 - **Rule engine:** `packages/content`, shared by the CLI, the admin API and the tests.
-- **Admin API:** Hono + MariaDB, the same stack as `apps/api`, sharing its db code. It's a **separate program on the same server** (`apps/admin-api`, its own systemd service and internal port), reached through nginx at `secure.letterlyn.com`. Admin routes don't exist in the public player API at all. No extra machine and no extra cost; setup steps for Remus are in server-setup.md §12.
+- **Admin API:** Hono + MariaDB, the same stack as `apps/api`, sharing its db code. It's a **separate program on the same server** (`apps/admin-api`, its own systemd service and internal port), reached through nginx at `secure.letterlyn.com`. Admin routes don't exist in the public player API at all. No extra machine and no extra cost; setup steps for Remus are on the server checklist page (https://claude.ai/artifact/3RZVW5eDurcLFqf1Rdh33u, step 12).
 - **Admin site:** `apps/admin`, Vite + React. The admin is mostly tables and forms, and React fits that (and matches the mobile app's React).
 - **Content delivery:** publish writes the manifest and per-pack files. The player API (or nginx, with caching) serves them at `api.letterlyn.com`.
 - **Python:**
@@ -154,7 +154,7 @@ All content lives in the database and reaches the apps **only through the API**.
 
 What needs protecting: **player data** (accounts, saves, purchases) and **admin access** (whoever gets in can change content for every player). The published content itself is public by design, since every phone downloads it, so drafts, flags and logs never go into it.
 
-- **Server** (already in server-setup.md): only 80/443 open; SSH only from Remus's and Doru's IPs with keys; automatic security updates; no source code on the server.
+- **Server** (on the server checklist page): only 80/443 open; SSH only from Remus's and Doru's IPs with keys; automatic security updates; no source code on the server.
 - **Database:**
   - MariaDB listens only inside the server, never on the internet.
   - **Content and admin data live in their own database** (`letterlyn_content_prod`), with its own user. The player API's user has no access to it at all: no admin accounts, passwords, logs or drafts.
@@ -180,7 +180,7 @@ What needs protecting: **player data** (accounts, saves, purchases) and **admin 
   - every admin action in the change log with who and when;
   - failed logins and lockouts logged;
   - an alert on repeated failures.
-- **Backups:** encrypted snapshots, plus a real restore test (still open in server-setup.md).
+- **Backups:** encrypted snapshots, plus a real restore test (still open on the server checklist page).
 - **Collect little:** player accounts store only what the game needs (no emails where a sign-in provider ID is enough), which also fits the kids policy.
 - **Before launch:** a security review of the code (`/security-review`), and a check of the live admin from outside.
 

@@ -1,0 +1,318 @@
+<title>Letterlyn Server Setup</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  /* Layout: one readable column; spec strip, then numbered setup steps (real order) as shared checklists. */
+  :root {
+    --bg: #f5f6f2; --surface: #ffffff; --ink: #1f2a1c; --muted: #5d6a58; --line: #dde3d6;
+    --accent: #4d7a3c; --accent-soft: #e6efdf;
+    --now: #b26a12; --now-soft: #fbefdc;
+    --later: #3f6a8a; --later-soft: #e2edf5;
+    --admin: #7a4a8c; --admin-soft: #f1e6f5;
+    --warn: #a3412f; --warn-soft: #f8e3de;
+    --code-bg: #eef1ea;
+    --font-display: 'Space Grotesk', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141a12; --surface: #1c241a; --ink: #e8ede2; --muted: #a2ae9b; --line: #2e3a2b;
+      --accent: #8fbf74; --accent-soft: #24331f; --now: #f0b45e; --now-soft: #3a2c16;
+      --later: #8fc0e6; --later-soft: #1c2c38; --admin: #d3a6e6; --admin-soft: #33223b;
+      --warn: #f09a87; --warn-soft: #3d221c; --code-bg: #232d20; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #141a12; --surface: #1c241a; --ink: #e8ede2; --muted: #a2ae9b; --line: #2e3a2b;
+    --accent: #8fbf74; --accent-soft: #24331f; --now: #f0b45e; --now-soft: #3a2c16;
+    --later: #8fc0e6; --later-soft: #1c2c38; --admin: #d3a6e6; --admin-soft: #33223b;
+    --warn: #f09a87; --warn-soft: #3d221c; --code-bg: #232d20; color-scheme: dark;
+  }
+
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
+  .wrap {
+    max-width: 780px; margin: 0 auto;
+    padding-block: 40px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid; gap: 28px;
+  }
+  header { display: grid; gap: 10px; }
+  .eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-family: var(--font-display); font-size: clamp(28px, 6vw, 40px); line-height: 1.1; margin: 0; text-wrap: balance; }
+  .lede { margin: 0; color: var(--muted); max-width: 64ch; }
+
+  .spec { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 12px; background: var(--surface); overflow: hidden; margin: 0; }
+  .spec div { padding: 14px 16px; display: grid; gap: 2px; min-width: 0; }
+  .spec div + div { border-left: 1px solid var(--line); }
+  .spec dt { font-size: 12px; color: var(--muted); letter-spacing: .02em; }
+  .spec dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+  @media (max-width: 560px) {
+    .spec { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .spec div:nth-child(3) { border-left: 0; }
+    .spec div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; font-size: 13px; color: var(--muted); }
+  .tag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .tag.now { color: var(--now); background: var(--now-soft); }
+  .tag.later { color: var(--later); background: var(--later-soft); }
+  .tag.admin { color: var(--admin); background: var(--admin-soft); }
+  .progress { margin-left: auto; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink); }
+  .status { margin: 0; font-size: 13px; padding: 10px 14px; border-radius: 10px; background: var(--accent-soft); color: var(--ink); }
+  .status.bad { background: var(--warn-soft); color: var(--warn); }
+
+  section.step { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 4px 14px; padding-top: 22px; border-top: 1px solid var(--line); }
+  .num { font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--accent); line-height: 1.3; }
+  .step-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+  .step-count { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  h2 { font-family: var(--font-display); font-size: 19px; margin: 0; }
+  .step-body { grid-column: 2; display: grid; gap: 10px; min-width: 0; }
+  .note { margin: 0; color: var(--muted); font-size: 14px; }
+
+  ul.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  ul.checks label { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; align-items: start; cursor: pointer; padding: 4px 0; }
+  ul.checks input { width: 17px; height: 17px; margin: 3px 0 0; accent-color: var(--accent); }
+  ul.checks input:disabled { cursor: not-allowed; }
+  ul.checks input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  ul.checks input:checked + .txt .what { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--line); }
+  .txt { display: grid; gap: 2px; min-width: 0; }
+  .who { font-size: 12px; color: var(--accent); font-variant-numeric: tabular-nums; }
+
+  code { font-family: var(--font-mono); font-size: 13px; background: var(--code-bg); padding: 1px 6px; border-radius: 5px; overflow-wrap: anywhere; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .03em; text-transform: uppercase; }
+  tr:last-child td { border-bottom: 0; }
+
+  footer { padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; display: grid; gap: 6px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Letterlyn · AWS Lightsail</span>
+    <h1>Server setup checklist</h1>
+    <p class="lede">Everything the Letterlyn server needs, in order: the site, the game, the API, the database, and the admin with its content. This page is the one we keep up to date. Ticks are shared: everyone with access sees who ticked what, and when.</p>
+  </header>
+
+  <dl class="spec" aria-label="Instance summary">
+    <div><dt>OS</dt><dd>Ubuntu 24.04 LTS</dd></div>
+    <div><dt>Region</dt><dd>Frankfurt (eu-central-1)</dd></div>
+    <div><dt>Plan</dt><dd>2 GB RAM</dd></div>
+    <div><dt>Runs</dt><dd>Site, game, API, admin, DB</dd></div>
+  </dl>
+
+  <div class="legend">
+    <span><span class="tag now">Now</span> before the apps go to the stores</span>
+    <span><span class="tag later">Before API launch</span> when M2 is ready</span>
+    <span><span class="tag admin">Before admin launch</span> when the admin is built</span>
+    <span class="progress" id="progress" aria-live="polite"></span>
+  </div>
+  <p class="status" id="status">Loading the shared ticks…</p>
+
+  <div id="steps"></div>
+
+  <footer>
+    <span>Letterlyn runs on its own server, separate from every other business. Ready-made files (service units, nginx config, sudoers rule, env examples) come from Doru: <code>apps/api/deploy/</code> now, <code>apps/admin-api/deploy/</code> when the admin is built.</span>
+    <span>Ticks marked "from Remus's status, 20 Nov" were copied from his written status note of 2026-11-20.</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  // The checklist. Each item id is stable: the shared ticks are stored under it.
+  var STEPS = [
+    { n: 1, title: 'Instance', tag: 'now', items: [
+      ['c-inst-1', 'Create the instance: Ubuntu 24.04 LTS, Frankfurt, 2 GB RAM plan (resize later if needed)'],
+      ['c-inst-2', 'Attach a static IP'],
+      ['c-inst-3', 'Automatic daily snapshots on, keep 7'] ] },
+    { n: 2, title: 'Firewall', tag: 'now', items: [
+      ['c-fw-1', 'Ports <code>80</code> and <code>443</code> open to everyone'],
+      ['c-fw-2', 'SSH <code>22</code> only from Remus\'s and Doru\'s IPs, key login only, passwords off'],
+      ['c-fw-3', 'The database is never reachable from the internet'] ] },
+    { n: 3, title: 'DNS', tag: 'now', note: 'All A records point to the static IP.',
+      table: [['Host', 'Serves'], ['<code>letterlyn.com</code>', 'Marketing site and privacy policy'], ['<code>www.letterlyn.com</code>', 'Redirects to letterlyn.com'], ['<code>play.letterlyn.com</code>', 'The web game'], ['<code>api.letterlyn.com</code>', 'Game API and published content (production)'], ['<code>staging-api.letterlyn.com</code>', 'Game API (staging)']],
+      items: [
+      ['c-dns-1', 'Add the five records above'],
+      ['c-dns-2', 'MX, SPF and DKIM records for the email provider (step 10)'] ] },
+    { n: 4, title: 'Software', tag: 'now', items: [
+      ['c-sw-1', 'nginx'],
+      ['c-sw-2', 'Node.js 24 LTS from NodeSource, so it lives at <code>/usr/bin/node</code>'],
+      ['c-sw-6', '<code>rsync</code> and <code>curl</code> (the deploys use them)'],
+      ['c-sw-3', 'MariaDB 11, listening on localhost only'],
+      ['c-sw-4', 'certbot (Let\'s Encrypt) with automatic renewal'],
+      ['c-sw-5', 'unattended-upgrades for security patches'] ] },
+    { n: 5, title: 'User and folders', tag: 'now', note: 'No repo, no git and no source code on the server. GitHub Actions builds on every push (<code>staging</code> branch → staging, <code>main</code> → production) and uploads only the finished files over SSH. The same steps also run as a script from Doru\'s Mac.', items: [
+      ['c-usr-1', 'Deploy user <code>letterlyn</code> (not root) that owns everything below'],
+      ['c-usr-2', 'SSH keys on <code>letterlyn</code>: the GitHub Actions deploy key and Doru\'s key (Doru sends both public keys)'],
+      ['c-usr-5', 'Sudo rule: <code>letterlyn</code> may only restart <code>letterlyn-api</code> and <code>letterlyn-api-staging</code>, without a password, nothing else. File <code>sudoers-letterlyn</code> → <code>/etc/sudoers.d/letterlyn</code>, mode 440'],
+      ['c-usr-3', 'Web folders <code>/srv/letterlyn/www/site</code> and <code>/srv/letterlyn/www/play</code>, built files only'],
+      ['c-usr-4', 'API folders <code>/srv/letterlyn/api/releases/&lt;id&gt;</code> and <code>/srv/letterlyn/api-staging/releases/&lt;id&gt;</code>; <code>current</code> points at the live one, and a failed health check switches back automatically'] ] },
+    { n: 6, title: 'nginx sites', tag: 'now', note: 'HTTPS on every site, HTTP redirects to HTTPS.',
+      table: [['Site', 'Points to'], ['<code>letterlyn.com</code>', '<code>/srv/letterlyn/www/site</code>'], ['<code>play.letterlyn.com</code>', '<code>/srv/letterlyn/www/play</code>. Gzip on; long cache for <code>/assets/*</code>, no cache for <code>index.html</code>'], ['<code>api.letterlyn.com</code>', 'Reverse proxy to <code>127.0.0.1:3000</code>'], ['<code>staging-api.letterlyn.com</code>', 'Reverse proxy to <code>127.0.0.1:3001</code>']],
+      items: [
+      ['c-ngx-0', 'Ready-made <code>letterlyn.conf</code> → <code>/etc/nginx/sites-available/</code>, enabled, then one <code>certbot --nginx</code> run for all five names'] ] },
+    { n: 7, title: 'API services', tag: 'later', note: 'Ready-made files: <code>letterlyn-api.service</code>, <code>letterlyn-api-staging.service</code>, <code>api.env.example</code>. The API creates its tables itself when it starts.', items: [
+      ['c-api-2', 'systemd services <code>letterlyn-api</code> (port 3000) and <code>letterlyn-api-staging</code> (port 3001), <code>Restart=always</code>'],
+      ['c-api-3', 'Secrets in <code>/etc/letterlyn/api.env</code> and <code>api-staging.env</code>, mode 600, owned by <code>letterlyn</code>, never in git (fields <code>DB_*</code>)'] ] },
+    { n: 8, title: 'Database', tag: 'later', items: [
+      ['c-db-1', 'Databases <code>letterlyn_prod</code> and <code>letterlyn_staging</code>'],
+      ['c-db-2', 'One user per database, privileges only on its own database'] ] },
+    { n: 9, title: 'Backups', tag: 'later', note: 'Decided 20 Nov: daily instance snapshots only for now; nightly database dumps come later.', items: [
+      ['c-bk-2', 'Daily instance snapshots running (step 1)'],
+      ['c-bk-1', 'Later: nightly compressed dump of the databases to a private Lightsail bucket, kept 30 days'],
+      ['c-bk-3', 'Test one restore after the first real data'] ] },
+    { n: 10, title: 'Email', tag: 'now', note: 'Required by the app stores. A forward to Doru\'s inbox is enough; use the company\'s usual provider.', items: [
+      ['c-mail-1', '<code>support@letterlyn.com</code>'],
+      ['c-mail-2', '<code>privacy@letterlyn.com</code> for data requests (GDPR)'] ] },
+    { n: 11, title: 'Monitoring', tag: 'later', items: [
+      ['c-mon-1', 'Lightsail alarm by email: CPU above 80%'],
+      ['c-mon-3', 'Lightsail alarm by email: disk above 80%'],
+      ['c-mon-2', 'Free uptime check (for example UptimeRobot) on <code>https://api.letterlyn.com/health</code>, once M2 is deployed'] ] },
+    { n: 12, title: 'Admin and content', tag: 'admin', note: 'The admin runs on this same server: a second Node program next to the player API, plus a folder with the admin site. Nothing new to buy. Ready-made files come in <code>apps/admin-api/deploy/</code> when the admin is built.',
+      table: [['Site', 'Points to'], ['<code>secure.letterlyn.com</code>', '<code>/</code> → <code>/srv/letterlyn/www/secure</code> (index.html for every page path); <code>/api/</code> → <code>127.0.0.1:3002</code>'], ['<code>staging-secure.letterlyn.com</code>', 'The same with <code>secure-staging</code> and port <code>3003</code>'], ['<code>api.letterlyn.com/content/</code>', '<code>/srv/letterlyn/content</code>: static files, gzip, long cache for versioned files, no cache for <code>manifest.json</code> (staging: <code>content-staging</code>)']],
+      items: [
+      ['c-adm-dns', 'DNS: <code>secure.letterlyn.com</code> and <code>staging-secure.letterlyn.com</code> → the static IP'],
+      ['c-adm-user', 'System user <code>letterlyn-admin</code>: no login shell, no SSH. The admin services run as it; the player API stays on <code>letterlyn</code>'],
+      ['c-adm-www', 'Admin site folders <code>/srv/letterlyn/www/secure</code> and <code>/srv/letterlyn/www/secure-staging</code>, built files only (uploaded by <code>letterlyn</code>)'],
+      ['c-adm-rel', 'Admin API folders <code>/srv/letterlyn/admin-api/releases/&lt;id&gt;</code> and <code>/srv/letterlyn/admin-api-staging/releases/&lt;id&gt;</code> with a <code>current</code> link, readable by <code>letterlyn-admin</code>'],
+      ['c-adm-content', 'Content folders <code>/srv/letterlyn/content</code> and <code>/srv/letterlyn/content-staging</code>, owned by <code>letterlyn-admin</code> (it writes each published version), readable by nginx, nobody else writes there'],
+      ['c-adm-svc', 'systemd services <code>letterlyn-admin-api</code> (port 3002) and <code>letterlyn-admin-api-staging</code> (port 3003), <code>User=letterlyn-admin</code>, <code>Restart=always</code>, listening on 127.0.0.1 only'],
+      ['c-adm-env', 'Secrets in <code>/etc/letterlyn/admin-api.env</code> and <code>admin-api-staging.env</code>, mode 600, owned by <code>letterlyn-admin</code>: content database login, session secret, 2FA encryption key'],
+      ['c-adm-sudo', 'Sudo rule: add <code>letterlyn-admin-api</code> and <code>letterlyn-admin-api-staging</code> to the restart-only list of <code>letterlyn</code>'],
+      ['c-adm-db', 'Databases <code>letterlyn_content_prod</code> and <code>letterlyn_content_staging</code>; users <code>letterlyn_admin_prod</code> and <code>letterlyn_admin_staging</code>, privileges only on their own content database'],
+      ['c-adm-dbsep', 'The player users (<code>letterlyn_prod</code>, <code>letterlyn_staging</code>) get no access to the content databases'],
+      ['c-adm-ngx', 'nginx blocks for both admin sites and the <code>/content/</code> location (table above); add both new names to the certificate'],
+      ['c-adm-headers', 'Headers on both admin sites: HSTS, <code>X-Frame-Options: DENY</code>, <code>X-Content-Type-Options: nosniff</code>, <code>Referrer-Policy: no-referrer</code>, <code>X-Robots-Tag: noindex</code>, strict Content-Security-Policy (in the ready-made block)'],
+      ['c-adm-rate', 'Login rate limit: nginx <code>limit_req</code> on <code>/api/auth/</code>, about 5 per minute per IP'],
+      ['c-adm-py', '<code>python3</code> present (already on Ubuntu 24.04): publishing runs the second checker with it, standard library only'],
+      ['c-adm-backup', 'Backups include the two content databases and <code>/srv/letterlyn/content</code>; one restore test (the content database is the only copy of the editors\' work)'],
+      ['c-adm-cf', 'Decide with Doru: Cloudflare Access in front of <code>secure.letterlyn.com</code> (free up to 50 users; needs the DNS on Cloudflare). Tick once decided either way'] ] }
+  ];
+
+  var stepsEl = document.getElementById('steps');
+  var statusEl = document.getElementById('status');
+  var progressEl = document.getElementById('progress');
+  var ticks = {};          // item id -> {done, by, at, note}
+  var names = {};          // user id -> display name
+  var canWrite = false;
+  var db = null, user = null;
+
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  var TAGS = { now: ['now', 'Now'], later: ['later', 'Before API launch'], admin: ['admin', 'Before admin launch'] };
+
+  // Build the static structure once; render() fills in ticks.
+  STEPS.forEach(function (s) {
+    var sec = el('section', 'step');
+    sec.appendChild(el('span', 'num', String(s.n)));
+    var head = el('div', 'step-head');
+    head.appendChild(el('h2', null, s.title));
+    head.appendChild(el('span', 'tag ' + TAGS[s.tag][0], TAGS[s.tag][1]));
+    var cnt = el('span', 'step-count'); cnt.id = 'count-' + s.n; head.appendChild(cnt);
+    sec.appendChild(head);
+    var body = el('div', 'step-body');
+    if (s.note) body.appendChild(el('p', 'note', s.note));
+    if (s.table) {
+      var wrap = el('div', 'table-wrap'), t = el('table'), th = el('thead'), tb = el('tbody');
+      var hr = el('tr'); s.table[0].forEach(function (h) { hr.appendChild(el('th', null, h)); }); th.appendChild(hr);
+      s.table.slice(1).forEach(function (r) { var tr = el('tr'); r.forEach(function (c) { tr.appendChild(el('td', null, c)); }); tb.appendChild(tr); });
+      t.appendChild(th); t.appendChild(tb); wrap.appendChild(t); body.appendChild(wrap);
+    }
+    var ul = el('ul', 'checks');
+    s.items.forEach(function (it) {
+      var li = el('li'), label = el('label'), box = el('input');
+      box.type = 'checkbox'; box.id = it[0]; box.disabled = true;
+      box.addEventListener('change', function () { toggle(it[0], box.checked); });
+      var txt = el('span', 'txt');
+      txt.appendChild(el('span', 'what', it[1]));
+      var who = el('span', 'who'); who.id = 'who-' + it[0]; txt.appendChild(who);
+      label.appendChild(box); label.appendChild(txt); li.appendChild(label); ul.appendChild(li);
+    });
+    body.appendChild(ul);
+    sec.appendChild(body);
+    stepsEl.appendChild(sec);
+  });
+
+  function fmtDate(iso) {
+    var d = new Date(iso); if (isNaN(d)) return '';
+    return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+  }
+
+  function render() {
+    var done = 0, total = 0;
+    STEPS.forEach(function (s) {
+      var sd = 0;
+      s.items.forEach(function (it) {
+        total++;
+        var t = ticks[it[0]], box = document.getElementById(it[0]), who = document.getElementById('who-' + it[0]);
+        var on = !!(t && t.done);
+        box.checked = on; box.disabled = !canWrite;
+        if (on) { done++; sd++; }
+        var line = '';
+        if (on) {
+          if (t.note) line = '✓ ' + t.note;
+          else line = '✓ ' + ((t.by && names[t.by]) || 'Someone') + (t.at ? ' · ' + fmtDate(t.at) : '');
+        }
+        who.textContent = line;
+      });
+      document.getElementById('count-' + s.n).textContent = sd + ' of ' + s.items.length;
+    });
+    progressEl.textContent = done + ' of ' + total + ' done';
+  }
+
+  function setStatus(text, bad) { statusEl.textContent = text; statusEl.className = 'status' + (bad ? ' bad' : ''); statusEl.hidden = !text; }
+
+  function resolveNames() {
+    if (!user) return;
+    var ids = Object.keys(ticks).map(function (k) { return ticks[k].by; }).filter(function (x) { return x && !names[x]; });
+    if (!ids.length) return;
+    user.profiles(ids).then(function (ps) {
+      ids.forEach(function (id) { names[id] = (ps[id] && ps[id].name) || 'Someone'; });
+      render();
+    }).catch(function () {});
+  }
+
+  var writing = {};
+  function toggle(id, on) {
+    if (!db || !canWrite || writing[id]) { render(); return; }
+    writing[id] = true;
+    user.id().then(function (me) {
+      return db.doc('ticks/' + id).set({ done: on, by: me || null, at: new Date().toISOString() });
+    }).then(function () { setStatus('', false); })
+      .catch(function () {
+        setStatus('This tick could not be saved. You may only have view access: ask Doru to give you edit access to this page.', true);
+        render();
+      })
+      .then(function () { writing[id] = false; });
+  }
+
+  render();
+  var timer = setTimeout(function () { setStatus('The shared ticks did not load. Sign in to claude.ai and reload the page to see and tick progress.', true); }, 10000);
+
+  if (window.claude && window.claude.use) {
+    Promise.all([window.claude.use('db'), window.claude.use('user')]).then(function (r) {
+      db = r[0]; user = r[1];
+      if (!db) { clearTimeout(timer); setStatus('Sign in to claude.ai to see and tick the shared progress.', true); return; }
+      var perm = user ? user.can('data.write') : Promise.resolve(null);
+      perm.then(function (ok) { canWrite = ok !== false; render(); });
+      db.collection('ticks').onSnapshot(function (snap) {
+        clearTimeout(timer);
+        ticks = {};
+        snap.docs.forEach(function (d) { var v = d.data(); if (v) ticks[d.id] = v; });
+        setStatus('', false);
+        render(); resolveNames();
+      }, function () {
+        clearTimeout(timer);
+        setStatus('The shared ticks did not load. Reload the page to try again.', true);
+      });
+    });
+  } else {
+    clearTimeout(timer);
+    setStatus('Open this page on claude.ai to see and tick the shared progress.', true);
+  }
+})();
+</script>
