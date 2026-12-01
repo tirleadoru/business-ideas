@@ -4,7 +4,7 @@ LetterLyn is the word-search game (🛠 building; company repo `../../letterlyn/
 Keep it updated after every meaningful LetterLyn discussion. **Rules and numbers live in `rules.md`** (check it before stating a rule); the long-form plan is `plan.md`.
 
 ## Files here
-- `rules.md`: every decided rule and number. `plan.md`: the product plan (§ numbers). `game-design.md`: the first design (v0.1). `server-setup.md`: the server spec for Remus.
+- `rules.md`: every decided rule and number. `plan.md`: the product plan (§ numbers). `game-design.md`: the first design (v0.1). Server spec for Remus: the live checklist page https://claude.ai/artifact/3RZVW5eDurcLFqf1Rdh33u (source `pages/server-setup.html`, shared ticks; keep it up to date; `server-setup.md` only points to it).
 - `pages/`: sources of the published pages; edit here and republish to the SAME artifact URL (pass `url`):
   - catalogue: https://claude.ai/artifact/1H1m7GW3Z4rSa2wryufJx7 (`pages/catalogue.html`, built by `tools/refresh-catalogue.sh`; open questions in `tools/decisions.py`)
   - content & coins: https://claude.ai/artifact/N8Pe225g5vkcBUc3fmLiFM (`pages/content-economy.html`; model `tools/economy-model.py`)
