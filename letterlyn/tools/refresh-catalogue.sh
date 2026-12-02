@@ -6,9 +6,9 @@ T="$(cd "$(dirname "$0")" && pwd)"
 CONTENT="/Users/dorutirlea/Business Ideas/letterlyn/packages/content"
 mkdir -p "$T/build"
 cd "$CONTENT"
-node scripts/check-catalog.mjs --lang ro --learn ro:en > /dev/null 2>&1 || true
+../../node_modules/.bin/tsx scripts/check-catalog.ts --lang ro --learn ro:en --quiet > /dev/null
 cp catalog/report.json "$T/build/report.ro.json"
-node scripts/check-catalog.mjs --lang en > /dev/null 2>&1 || true   # leaves catalog/report.json = English
+../../node_modules/.bin/tsx scripts/check-catalog.ts --lang en --quiet > /dev/null   # leaves catalog/report.json = English
 python3 scripts/wordfill/compile_extras.py > /dev/null
 python3 "$T/shelf_metrics_all.py"
 python3 "$T/round2q.py" > /dev/null
