@@ -1,0 +1,474 @@
+# Card doubts from the definition naturalness pass (2026-12-04)
+
+Notes the writer/reviewer agents left for Doru while rewriting definitions (all 29 shelves). Mostly about the **word pair itself** (outside this pass: they only changed definitions) or cards to double-check. Alcohol/tobacco *definitions* are fine under the rules (plain words OK; only examples may not show use), so those notes need no action. Use this list during the manual check.
+
+- I left alone three cards where the Romanian avoids the answer word: LEVERET (the RO adds "abia născut"), LONG LEGS ("picioare înalte") and HIGH WALL ("zid mare").
+- Doru may want to look at them.
+- I left BIG EYES ('Ochi largi') alone because the obvious fix would repeat MARI; please check it yourself.
+- Doubts for Doru: EXERCISE=MIȘCARE now uses 'activitate fizică' on both sides because the RO can't say 'moving'.
+- The answer words GRASSHOPPER=LĂCUSTĂ (lăcustă usually means locust) and ELUSIVE=EVAZIV may need a look, but I left them alone.
+- I left two things unchanged for you to decide: the CROOK=BÂTĂ pair itself (a shepherd's crook is more a toiag or cârjă than a bâtă), and DROPPINGS using "Caca" while COPROLITE uses "Excremente".
+- Worth a look by Doru: MALE ("A boy animal" / "de sex masculin"), MUSHROOMS ("Ființe moi…") and MARBLED ("modele în valuri").
+- Doubtful ones for Doru: PRICKLY PEAR now says "tulpini" because the pads are really stems, not leaves; PLANTS uses "Lucruri vii" instead of "Ființe"; SACK ("Pungă mare din pânză") was left as it was but may still sound odd.
+- I left it alone because its definition is fine, but rule 7 may mean the card should go.
+- Please check SMELL=MIROS and SLOWLY=ÎNCET; those rewrites are the least certain.
+- Doubts: I left BULLET and BIRD SHOT (gun references) unchanged as out of scope.
+- BANKNOTE RO is now just "Bani de hârtie.", so check that it reads well enough.
+- Three need Doru's eye: COVER=CAPAC repeated its own answer word, so I dropped 'cap' from the EN too.
+- Two to check: GRAPE=STRUGURE, which I left alone even though EN describes one grape and RO describes the bunch, and FEMALE=FEMELĂ, which I rewrote as 'can become a mother' on both sides.
+- Two were factual fixes Doru should look at: JAY now says "bright blue in its feathers" because the Eurasian jay is not all blue, and HONEYCOMB drops wasps because wasp combs are not wax.
+- Please look at three cards: MEAD=MIED, whose definition describes a fermented drink and may break the no-drinking rule; OUTBREAK=FOCAR, where "focar" names a place but "outbreak" is an event, left unchanged; and MALE=MASCUL, now defined as "an animal that can become a father, not a mother".
+- Doru should look at SANDBANK=BANC DE NISIP, which I left unchanged: both sides define a sandy riverbank that bee-eaters nest in, but "banc de nisip" usually means a sandbar in the water.
+- Doru should check two pairs: PERFORMER, where EN now says "acts" and RO says „joacă teatru” (the old EN "plays" was ambiguous), and PRIMARIES=REMIGE, which I left unchanged: in RO, remige means all the flight feathers, not just the primaries.
+- Doru should check two things: CHAMPAGNE=ȘAMPANIE (Yachts topic) is a drink and breaks the no-drinking rule, so it may need replacing; and STACOJIU usually means a brighter scarlet than "crimson", so the pairing itself may be off.
+- I left the key VULTURE=VULTUR alone (plain 'vultur' usually means eagle; 'vultur pleșuv' would be more exact), and WARM=CALD's new text is worth a quick look.
+- Two things are worth checking yourself: ELECTRIC now says "like the faint signals that living things give off", and FORD now lists "people, carts or cars" on both sides.
+- I did not change PIPE=PIPĂ, but its definition says "used for tobacco", which may break the no-smoking rule, so Doru should decide on it.
+- Please check LIQUEUR=LICHIOR (Sardinia): the card is about an alcoholic drink, which may break the no-drinking rule, so I left it as it was.
+- Doru should look at two cards I left unchanged: GROG=GROG is defined as a rum drink, which breaks the no-drinking rule, and JEWEL=BIJUTERIE is defined as a precious stone, though „bijuterie” means a piece of jewelry, so the word pair itself may need another look.
+- Doubts: SOURCE=SURSĂ for a river source (Romanian normally says „izvor”), and SWEEP's RO adds an image („ca atunci când strângi gunoiul”), which I left as is.
+- I left these alone and Doru may want to check them: WHISKEY, which is an alcohol card in Peat bogs and goes against the no-drinking rule; THICK, where both sides define it as "wide/lat"; and the scary-story definitions for VAMPIRE and ZOMBIE.
+- Most fixes are stiff Romanian verbal nouns (Lăsarea, Darea, Ținerea, Mișcarea) rewritten as „Când …", plus calques („din nou și din nou", „tipar", „set de semne") and a few EN/RO fact mismatches (strong/thick, loud, bright, job); REVENGE now uses Doru's approved wording.
+- RUM=ROM is a card about an alcoholic drink, which goes against the no-drinking rule; I left it unchanged so Doru can decide whether to keep it.
+- GOGGLES RO avoids the answer word 'ochelari', so Doru may want to check how it reads.
+- Doru should check these: EN was changed on DOLOMITE (magnesium was called a mineral), EDGE=BUZĂ and FOREST=CODRU (EN repeated the answer word), FRESH AIR (EN drops "clean" because RO can't say "curat"), and FENCE (both sides said "wall"/"zid" for a wood or wire fence).
+- CASINO (Desert cities) is about games played for money, which the guide forbids; I left it because only the definition was mine to change, so you need to decide whether the card stays.
+- Two cards to check: BULGE (EN dropped "on the side of something" so it matches RO), and ALCOHOL=ALCOOL (Park rules), which is about drinking, so it may break the content rule.
+- I left that one unchanged.
+- Separately, MULLED WINE=VIN FIERT (Mountain huts) is a drinking word and may break the no-drinking rule; Doru should decide whether to keep it.
+- Doru may want to check SOGGY=JILAV (jilav means damp, but the card defines it as "wet and soft") and SOLSTICE, which only describes the December (northern winter) solstice; I left both pairs as they are.
+- I changed both sides of two cards because the Romanian word means something different from the English definition, so please check them first: JAM=DULCEAȚĂ (dulceață is whole fruit in syrup, not a spread) and LICORICE=LEMN-DULCE (lemn-dulce is the root, not a black candy).
+- I also left a few close calls unchanged for you to decide: GRAPE=STRUGURE (one berry vs a whole bunch), HATCHET=BARDĂ (toporișcă may fit better) and GRID=GRILĂ (grilaj may fit better).
+- I did not touch the adult-drink cards (ALE, AMARETTO, BEER, BELLINI, BRANDY); Doru may want to check them against the no-drinking rule.
+- Doru may want to decide whether WINE ('a drink made from grapes') and TAVERN ('eat and drink') break the no-drinking rule; I left both unchanged.
+- Doru should look at GRAFT=ALTOI: the RO example uses "altoi" as a noun while the EN example uses "graft" as a verb, so I made the RO definition a noun and left the EN a verb, which means the two now differ in word type.
+- I changed COMPOST=COMPOST to "fertilizer"/"îngrășământ" to match Doru's approved COMPOST rewrite in the guide, but it may be a different card from the one he approved, so please confirm.
+- I left these definitions as they were because the words themselves are about drinks or drugs, so Doru should decide whether to keep these words at all.
+- I left those definitions as they were; Doru should decide whether those words stay.
+- PERRY (cidru de pere) and RUM (rom) are drinks for adults, which may break the no-drinking rule; I left them untouched because that is a card decision for you, not a wording fix.
+- TEQUILA, VODKA and WINE are drink words, which the no-drinking rule covers, so Doru should decide whether they stay.
+- I left them unchanged.
+- Doru should check two things.
+- First, the CIGARETTE=ȚIGARĂ card (Litter picking) seems to break the no-smoking rule; I left it unchanged because removing it is his call.
+- Doru should check two of them: FENCE, where "wall"/"zid" became "barrier"/"împrejmuire", and FOGHORN, where "corn" became "semnal sonor".
+- One doubt, left unchanged: in GRAPE=STRUGURE the EN describes a single berry but the RO "strugure" is the whole bunch (the example shows the bunch), so Doru should decide which sense the card means.
+- Please check RATTLE ("clinchete" for clicking) and SHEARS: I rewrote the RO to avoid repeating the answer word, but the EN still says "Big scissors".
+- Three cards repeat errors Doru already fixed: LONGITUDE ("Cât de la est"), MUG=CANĂ ("pahar") and MARKER ("pix", which is a ballpoint pen).
+- Worth Doru's look: PEEL=COJEȘTE was defined with "When…" and now uses the infinitive in both languages, and PANTS uses "crac".
+- Two were facts: STRING said "thin" in EN but "groasă" in RO, and SULFUR claimed burning sulfur smells of rotten eggs, so I tied that smell to hot springs instead (worth a check).
+- Also for Doru: SPRAY=SPRAY's definition describes the bottle while its example means the mist, and STARTLE (makes someone jump) vs TRESARE (jumps yourself) differ in direction, but I left both alone.
+- Left for Doru: WADE=BĂLĂCEȘTE ('a se bălăci' means splashing about, not just walking through water, so the pair itself is questionable) and WINE=VIN (a drink card, which may clash with the no-drinking rule).
+- Cards for Doru to look at himself: BEER=BERE ("A drink for grown-ups") goes against the no-drinking rule, and CANISTER=CANISTRĂ uses a word that in Romanian usually means a fuel jerrycan.
+- I left both definitions as they were.
+- CIGAR=TRABUC is about tobacco and so touches the no-smoking rule, but I left it unchanged because the Cigar Galaxy needs that sense, so Doru should decide.
+- Doru may prefer a simpler wording there.
+- Doubts: OATS now says „terci” to avoid repeating „ovăz”, and PAST was rewritten on both sides as "The time before now." / „Vremea de dinainte de acum.”, so check those two.
+- LATITUDE and LONGITUDE got the same "cât de departe spre…" fix Doru approved earlier.
+- I left HEAT ("Senzația de cald") and INFLATED (the balloon image) unchanged, but they are borderline.
+- Doubt: SACK=SAC still says "Un sac mare" in the RO, which repeats the answer word; I left it because the star name "Sacul de Cărbune" repeats it anyway.
+- Left for Doru to decide: TIDES and WORLD still use "lună" for a planet's moon, while other cards say "satelit".
+- Two to check: CONSTIPATION RO now says "să faci caca" to match the EN "go poop", and CHAMPAGNE ("vin spumos") was left as it is, although the guide bans drinking topics.
+- Content to check: BEER, BREWER and ALCOHOL (drinking) and BOMB, BULLET and CANNON (weapons) are in this batch, and I did not change their definitions.
+- Doru may want to check it, since the topics are Joints/Knees.
+- I also took beer out of MALT and wine out of MUST under the no-drinking rule, so please check that you agree with that.
+- Two cards break the guide's "no drinking/betting" rule (BEER=BERE, BET=PARIU); I left their definitions as they are, but Doru should decide whether to keep them.
+- Please check those two.
+- Doru should look at two cards: WINE=VIN ('a drink for grown-ups') touches the no-drinking rule, so I left it for him to decide.
+- TOOTHPASTE ('A paste' / 'Pastă') repeats the answer word on both sides; I left it because I found no good alternative.
+- I left DOWEL=DIBLU alone, but please check it: in Romanian 'diblu' usually means a wall plug, so 'cep de lemn' may fit the card better.
+- CASINO=CAZINOU (topic Spam) is about gambling, which goes against the no-betting rule, but I left the text alone: whether the word stays is Doru's call.
+- Doru may want to check LATHE, where I changed both sides because a lathe cuts a master disc (lacquer) that vinyl records are made from, not vinyl itself; I also rewrote the English for MEANING.
+- Two changes are judgment calls Doru should check: SACK now reads "Ambalaj" instead of "Pungă", and for ROUNDED I dropped "soft" on both sides.
+- Doubtful, left unchanged: SNAKE (Flip phones) is defined as the animal although the example is the phone game, and SURNAME's EN still says 'family name', which the RO can't say.
+- I checked all 450 cards and changed 33.
+- Doru should look at the cards themselves, not just the definitions: BRIOCHE=BRIOȘĂ (in Romanian 'brioșă' usually means a muffin), and the drink cards BEER, BLOODY MARY, BRANDY and BREWERY may break the no-drinking rule.
+- I left their wording alone.
+- I also matched COMPOST to Doru's approved 'fertilizer/îngrășământ' wording, while COMPOSTABLE still says 'rich soil'.
+- Doru should check several alcohol cards (CAIPIRINHA, CHABLIS, CHACHA, CHAMPAGNE, COGNAC, CORKSCREW), which conflict with the no-drinking rule.
+- I couldn't fix those in the definitions, so they are left unchanged.
+- Doru may want to check VAN (EN changed to "big, closed vehicle" to match RO) and THIN (EN shortened to match RO).
+- Several cards define alcoholic drinks or a place to drink them (GUEUZE, LAMBIC, HEURIGER, HORILKA, KIRSCH), which may break the no-drinking rule; I left them unchanged for Doru to decide whether to keep those words.
+- I left these alone, but they conflict with the "nothing about drinking" rule, so Doru may want to drop or rethink them.
+- Left for you to decide: MACEDONIA and OHRID say "Macedonia" when the country is now North Macedonia, and several cards are alcoholic drinks (LIQUEUR, MALBEC, MIMOSA, MULLED WINE, OUZO, PALINKA), which may clash with the no-drinking rule.
+- STOUT=BERE NEAGRĂ is a beer card that can't be defined without beer, so I left it for Doru to decide whether the card should stay under the no-drinking rule.
+- Doubts I left as they were: TARRAGON says licorice in EN and anason in RO.
+- Worth a look by Doru: BRIOCHE=BRIOȘĂ (brioșă often means a muffin in Romanian) and the drink cards ARAK, BEER, BOURBON and BLOODY MARY, given the no-drinking rule.
+- I left all five unchanged.
+- Please check CHUNKS=BUCĂȚI and CHERRYWOOD=CIREȘ: to avoid the answer word, CHUNKS lost 'solid' on both sides and CHERRYWOOD's EN now says 'fruit tree'; CARD now says 'from the bank' on both sides.
+- Doru may want to drop them under rule 7.
+- I left OUZO and PASTIS ("drink for grown-ups" / "strong drink") unchanged, but they touch the no-drinking rule.
+- PALATE=PALAT and NUT=NUCĂ look like pairing problems, not definition problems, so Doru should check those.
+- I left several adult-drink cards as they are (KIRSCH, MALBEC, MARGARITA, MARTINI, LIMONCELLO, LIQUEUR, MEAD) except for one RO wording fix on MALBEC, but they may break the no-drinking rule, so Doru should decide on them.
+- DIGESTIF is still an after-dinner drink, usually alcoholic, even with the wording softened, so Doru may want to drop that card.
+- I left DRIED CHILIES/DRIED PEPPERS (Romanian side repeats "ardei", which is hard to avoid) and CRACKLING=SFÂRÂIT (English says "popping", Romanian says just "sound") for him to decide.
+- Doubts for Doru: SEATS now says "chairs or benches" on both sides, and I left alcohol cards (RAKI, RED WINE, SANGRIA, PUB) unchanged as neutral.
+- Please check SPIT ROAST, where I changed „țepușă” to „frigare”.
+- I left all four in place for you to decide.
+- Doru should also decide on BEER, BRANDY and CALVADOS ("grown-up drink"), which I left alone, and on BATIK=BATIC, since "batic" usually means a headscarf in Romanian.
+- Doru should check these: TASTE (the EN said 'how food feels', which describes texture), UMAMI (the RO 'sățios' means filling), TEMPERING ('snappy' became 'snaps cleanly'), and alcohol cards (TEQUILA, VODKA, VERMOUTH, WHISKEY), which I left as they are even though the guide says to avoid drinking.
+- DIAL=CADRAN is defined as a knob ("rotiță"), but a cadran is the numbered face, so Doru may want to look at that key.
+- I also applied Doru's approved COMPOST wording ("fertilizer"/"îngrășământ") to this card, and changed "băutură tare" for CONCENTRATE, because it means liquor in Romanian.
+- Doru should check three cards: CHAMPAGNE, CHERRY BRANDY and COGNAC are about alcoholic drinks and I left them alone (rule 7); CANDY COATED=DRAJEURI pairs an adjective with a noun; and CASHEW defines the word with "cashew"/"caju" on both sides.
+- KIRSCH, LIQUEUR and LIMONCELLO (alcohol) and LOTTERY (betting) break rule 7 but can't be defined without it, so I left them for you to decide whether to keep these words.
+- Doubts for Doru: several cards are wine or alcohol drinks (MALAGA, MARSALA, MEAD, MIMOSA, MULLED WINE), which may break the no-drinking rule, but I did not change them; also NOUGAT=NUGA uses RO "nuci", which reads as walnuts, for EN "nuts".
+- Please check these: SLEIGH (I now use „Vehicul cu tălpi” to avoid repeating „sanie”), STICK=BĂȚ („o bunătate dulce”) and SOUR CREAM (EN and RO both now describe a food made from milk).
+- Two things for Doru to decide: these sweets cards mention alcohol (TOKAJ, VIN SANTO, VODKA, WHISKEY, WHITE WINE, WINE), and "gumos/gumat" for chewy is used inconsistently (I changed it to "elastic" in TAPIOCA and TURKISH DELIGHT, but THICK STRAW still says "gumoase").
+- I left some cards where the answer word is hard to avoid (PRUNES, POPPY SEEDS, SAUSAGES, RICE PUDDING), and RELEASE, RESCUE and SACK/SACKS ("pungă") are worth a quick look; SCHOOL FAIR=SERBARE also looks like a mismatched pair, but I didn't touch the key.
+- Doru may want to drop them.
+- Doubts I left alone: COOKED=FIERT pairs "cooked" with a word meaning boiled; CUSHION(S)=PERNĂ/PERNE and CHRISTMAS TREE=BRAD DE CRĂCIUN still repeat the answer word in RO because there is no easy way around it; CHAMPAGNE and CHEERS touch on drinking.
+- Two RO edits Doru may want to check: KNOB=BUTON#2 is now "Rotiță…" so it no longer repeats the answer word, and HEATED=ÎNCĂLZIT is now "Ținut la cald…".
+- Two more need Doru's eye: MOM=MAMĂ is now "Părintele tău care este femeie" and still reads a bit stiff, and MULLED WINE=VIN FIERT (topic Warm drinks) is about alcohol, which goes against the no-drinking rule, so he may want to drop that card.
+- I checked all 471 cards and changed 40.
+- I left three cards for you to decide: PIPE=PIPĂ defines smoking, which breaks the no-smoking rule but can't be avoided for that word; PINECONE repeats "cone/con" in both definitions; and PORK=PORC's RO dodges "porc" with the stiff "animalul de fermă cu rât" while the EN still says "pig".
+- Please check three judgment calls: VOLTS (I changed both sides to "push of electricity" because volts do not measure current), THREAD=FILET (RO said groove, I changed it to a raised ridge) and THRESHOLD=PRAG (RO said it is part of the door, I changed it to the strip on the floor).
+- Please check two calls: SPIN=ÎNVÂRTE is now broader than "turning a stool" (the topics are stools and fans), and SILK=MĂTASE still says "viermii de mătase" because I found no natural way to avoid it.
+- I left them unchanged.
+- For BEANIE=CĂCIULĂ I used "Bonetă" in the Romanian to avoid repeating the answer word, which overlaps with the BONNET=BONETĂ card, so Doru may want another wording.
+- Please check MANURE, where I used the child word "Caca", and MOVEMENT=MIȘCARE, which still repeats its answer word on both sides because I found no natural way around it.
+- Doubts for Doru: DOORSTEP=PRAG (prag is the threshold, not the step outside, but I left it) and DOLPHIN 'clicuri' (an anglicism, also left).
+- The ones Doru may want to look at: GRADES=NOTE, where I replaced "calificative" (the primary-school grading system) with "aprecieri"; HOT COCOA, where the English now mentions milk to match the Romanian; and HOT TOWEL=PROSOP CALD, which I left as it was even though both sides still use the word towel/prosop.
+- Please check four calls: STONE=PIATRĂ now uses "Nestemata" so the answer word isn't repeated, SURNAME's EN now says "parents" to match the RO, SMOOTH no longer says "flat" (wrong for a smooth pebble), and STICKER/STICKERS now follow your approved "cu spatele lipicios" wording.
+- I left optional forms like "a ajuta pe cineva" (vs "a-l ajuta pe cineva") unchanged, and twins/triplets still say "în aceeași zi" where EN says "at the same time".
+- Doru may want to rule on both.
+- Two need a decision from you: PLUM BRANDY=ȚUICĂ (Wedding feast) is about an adult drink, so it breaks the no-drinking rule however it is written, and I left it as it was.
+- BEANIE's RO 'Un fel de pălărie' and BRISTLES' RO 'pensulă' are a bit odd, but I kept both to avoid the answer words; Doru may want to look at them.
+- Please check these: DUCK, where both sides now describe the bird ("flat beak") instead of naming it; FENCE, changed from "zid" to "îngrăditură"; and DRESS SHIRT, where I removed "smart" from the EN.
+- Two I left alone but you may want to check: CLEAT=CRAMPON uses the word for the studs to name the whole shoe, and CANCEL=ANULEAZĂ has RO "a-l șterge" against EN "take it back".
+- Please check two cards: LOTTERY=LOTERIE is a betting topic I left as it was, and I rewrote MINERAL because 'not from chemicals' was false.
+- I left FUR HAT=CĂCIULĂ and FUR HAT=CĂCIULĂ DE BLANĂ alone, but both define a căciulă as a "Pălărie", so Doru may want to reword them, and HAZELNUT now mentions a hard shell on both sides.
+- Some calls need Doru's check: OFFICER=OFIȚER (I removed "cu un grad mai înalt" because the example is an ordinary police officer), PEANUTS (Romanian "nuci" was wrong, so I rewrote both sides as seeds) and PLUM BRANDY=ȚUICĂ (definition left as is, but it is a drinking word on a kids' card).
+- SNUFFBOX mentions tobacco, which is the word's meaning, so I left it; also check SHROUD (wrapping the dead) for the kids audience.
+- SATCHEL=TOLBĂ for a mail carrier's bag and RAINCOAT=PELERINĂ are answer-word choices I did not touch; Doru may want to look at them.
+- Two things to decide: TOBACCO (mentions cigarettes) and WINE (a drink for grown-ups) are about smoking and drinking, which the rules forbid, so it's your call whether those words stay.
+- Doubts: AISLE=RAION (a raion is really a store section, not a walkway; I left it), and the BEER, ALCOHOL and BREATHALYZER cards touch drinking but are part of the word list, so I left them.
+- I left CHAMPAGNE, COCKTAIL, CIGARETTES and CIGARETTE BUTTS as they are, but their topics touch drinking and smoking, so Doru may want to check whether those cards should stay.
+- Doubts for Doru: LOTTERY=LOTO and MINES=MINE may clash with the no-betting/nothing-scary rule, and I left both unchanged.
+- Doru should look at GUN=ARMĂ: its RO says "Obiect de apărare" for EN "weapon" (probably a deliberate softening), and I left it as it was.
+- Doru may want to look at three words that weren't mine to change: DRUNK=BEAT (rule 7 bans drinking topics), DRUGS=DROGURI, and the plural EXPLOSIVES=EXPLOZIBILI.
+- Worth a look: ODDS=COTE (Jockeys) is betting-related, though I left its definition as is; NOUGAT and PRALINE say "nuci" (walnuts) for a general "nut".
+- I left SMOKING=FUMAT and SOBER=TREAZ unchanged because the word itself is about smoking or drinking, so Doru may want to drop those words from their topics.
+- TOBACCO and WINE are left as they are but touch the smoking/drinking rule, so Doru may want to check those topics.
+- The card content itself may break the no-betting/scary rule: SCRATCH CARD=LOZ is a gambling ticket and SHOTGUN=PUȘCĂ is a weapon, so Doru should decide whether to keep those cards; I only fixed the RO wording on SHOTGUN.
+- Please check: I took "stiff" out of EN BRISTLES because the BRUSH card says soft hairs.
+- ANTIQUE=ANTIC is left as is, but „carte antică din 1850” (a book from 1850 called "ancient") in its example is questionable Romanian.
+- Not changed: CHAMPAGNE=ȘAMPANIE (Graduation day) is about a drink, which the no-drinking rule may forbid, so Doru should decide whether to keep the card.
+- The pair NERVOUS=NERVOS needs Doru's decision, because in Romanian „nervos” means irritated, not worried, so the example „Sunt nervos în prima mea zi” is wrong.
+- Doubts for Doru: MARKER=CARIOCĂ is now „Un fel de pix…" and KNITTING says „fire de lână" for yarn.
+- Doru should check SMOKING=FUMAT (Library rules): its definition is about cigarettes, against the no-smoking rule, so the card may not belong.
+- I left WINE=VIN (topic Book club, "a drink for grown-ups") alone, but it clashes with the no-drinking rule, so Doru may want to drop or replace that card.
+- Doubts for Doru: RECEIPT now names due dates on both sides (based on the example), and RIGHT=DREAPTA was reworded on both sides because 'side of the hand' made no sense.
+- I left them unchanged because that is a decision for Doru: keep them or drop them from the packs.
+- Please check these two: FLOWERS now avoids the answer word "Flori" by using "Buchete colorate", with the EN changed to match, and FOOT FAULTS=CALCĂ LINIA uses "pășești pe linie" so it doesn't repeat "calcă".
+- Three things are for Doru to decide: the key CHOREOGRAPHY=COREOGRAFIE uses a misspelling of COREGRAFIE, CHAMPAGNE=ȘAMPANIE is an alcohol word in a kids' game, and CROWN=COROANĂ ("king's prize" / "semnul unui rege") is a bit vague but I left it unchanged.
+- Most fixes are stiff or word-for-word Romanian, such as 'Spus despre numere', 'Facerea unui lucru', 'marș vesel de oameni', 'făcută de om' and 'din o sută'; a few RO lines left out a fact the EN has (NOME: dogs, PADS: hard, PELOTON: main, POLISH: clean, PROTEST: out loud).
+- Please double-check two judgment calls: PARRY=DEVIERE, where I removed 'în lateral' because the example has the ball going over the bar, and PLANING, where I reworded the RO as 'în loc să înaintezi prin ea'.
+- Please check two: MOM, now 'The woman who raises you and takes care of you' on both sides, since the RO cannot say 'mama'; and MALLET=CIOCAN, which no longer uses 'hammer' or 'ciocan' (it now says long wooden stick with a big head).
+- TOTE was rewritten to drop "odds", because odds are about betting; Doru may want to look at that whole card.
+- Worth checking: STRINGING=RACORDARE, since Romanian usually says 'racordaj' for a racket (I left the word alone because it is the answer word, not the definition), and SWIM CAP, where I changed both sides to 'hat'/'bonetă' so they no longer repeat the answer word.
+- I left the definitions of CASINO=CAZINOU, CROUPIER=CRUPIER and CHIPS=JETOANE as they are, but these words are about betting, so Doru may want to drop the cards.
+- One thing for Doru to check that I left alone: is RIGGER=PORTANȚĂ the right rowing term?
+- Left unchanged for Doru to decide: BEER and BET, which by rule 7 should have nothing about drinking or betting, and the chess terms BREAK=RUPERE and BLIND=ORB.
+- Doru may want to check that this matches the other chess packs.
+- Two cards I left alone but you should check: GRIN=RÂNJET, because 'rânjet' sounds like a sneer in Romanian while the EN says 'a big, wide smile'; and GAMBLER=CARTOFOR, which is about playing for money and may break the no-betting rule.
+- Doru should check LION and LEOPARD: I changed "pisică sălbatică mare" to "felină mare și sălbatică", because in Romanian "pisică sălbatică" means the wildcat.
+- He should also check MARBLE and MARBLES, which now use "sferă", a word a child may find formal.
+- Doubtful calls for Doru: POOL=BAZIN ('splash down' / 'plonjează') and PLANTS='Ființe care cresc' (kept, although 'ființe' is unusual for plants).
+- One doubt I left unchanged: SIDE=LATURĂ for a cube face, because Romanian would normally say "față", so Doru may want to check that pair.
+- Doru should check TAG=LEAPȘĂ ("it" was dropped on both sides) and TANGO ("slow" was removed from the EN).
+- Also, GIN=GIN is a drinks card, which breaks the no-drinking rule; I left it unchanged, so Doru may want to drop it.
+- I left the definitions of CHAMPAGNE, COCKTAIL and CIGARETTE unchanged, but these cards are about drinking and smoking, so Doru may want to remove them.
+- Please check FADE ("A lumina tot mai slab, încetul cu încetul") and EXTENDED ("Lungit și ținut drept").
+- Doubtful and left alone: NINTH ('nine steps above the root' is loose music theory) and OFF-KEY ('Cântat pe note greșite', which is acceptable but could be smoother).
+- Please check: KIMONO, where "eșarfă" became "brâu"; LIGHTNING, where "străfulgeră" repeated the answer word; MARIACHI, where both sides read as if the instruments wore the hats; and the JACKET/JACKETS EN wording, which now matches the RO "worn over other clothes".
+- PROHIBITION and RUM are about alcohol by topic, so I left them for Doru to decide.
+- Some cards may break the no-drinking/smoking/scary rule, and I left them as they are for you to decide: TEQUILA, WHISKEY=WHISKY, TOBACCO and TORTURE.
+- Two doubts for Doru: SOFT SHOES and STICKS repeated the answer word, so I rewrote both sides without it, and SURF now says "standing on a board" on both sides.
+- Please check CUSHION=PERNĂ and FLOOD=POTOP: both sides were reworded so they no longer repeat the answer word ("pillow"/"pernă" and "flood").
+- Also check ENERGY: "heat" became "heating"/"încălzirea" on both sides.
+- For Doru to decide: ABSINTHE and BAR=BAR are drinking words, which the guide forbids, so they may need dropping or a different sense rather than a rewrite.
+- Two cards I left alone may clash with the no drinking/betting rule: CASINO ("play games for money") and CHAMPAGNE ("like the bubbly drink").
+- Doubts to check: GOWN=ROCHIE and HARE=IEPURE still repeat the answer word in the Romanian, because I found no natural way around it, and the GOGGLES English now says "protective eyewear" so it no longer says "glasses", which the Romanian can't say.
+- PIPE=PIPĂ (Cubism) still says "used for tobacco", which brushes against the no-smoking rule; I left it as is so you can decide.
+- Most fixes are Romanian calques ("din nou și din nou", "țin în sus", "Jucarea", "Vizionarea"), places where the RO left out a qualifier the EN has (bright, round, soft, dull, to read), and definitions that repeated the answer word.
+- For the answer-word cases (KILN, LEAVES, MINT, MARBLES, MARGIN, MEMORY), please check the new wording reads well for kids; for KILN and MINT the English also had to drop "oven" and "mint".
+- TALL is the only card where I rewrote both sides, so check that one.
+- Doubts I left unchanged: TIMER=CRONOMETRU says the device rings, VINE=VIȚĂ is really a grapevine, and WINE/WINE PRESS (drinking) are still in the deck.
+- Doru may want to check a few word choices by hand: ALE=BERE (a drinking word; I only made the two sides match), BET=PARIU (betting), and BOMB, BULLET and BULLETS, which stay unchanged.
+- Please check SET=DECOR, SELF-PORTRAIT and SCRATCHES, where the wording changed more than elsewhere.
+- Doru should decide on DIONYSUS: I took 'wine' out of both sides under the no-drinking rule, but that is a content call.
+- Two are judgment calls Doru should check: CHARIOT, where both sides now say "from long ago" instead of "old" so it doesn't read as a worn-out farm cart, and DAUGHTER, rewritten on both sides.
+- MARTHA: I replaced "câmpie" with "landa sălbatică" for the moor, which is accurate but may be unfamiliar to kids, so please check it.
+- I left MEAD as it is (it never mentions alcohol) and JEWEL=BIJUTERIE (defined as a precious stone) for you to judge.
+- I aligned HATCHET=BARDĂ, HARE, HAG=ZGRIPȚUROAICĂ and HEARTH on the EN side, and left GIGGLE alone: EN "silly" against RO "pe înfundate" is a small gap you may want to look at.
+- REVENGE now uses Doru's approved wording; ROLL's „peste cap" meant somersault; RANSOM had the wrong person freeing.
+- I left PIPE=PIPĂ (Sherlock Holmes, Gnomes) unchanged, but its definition says "filled with tobacco", which may break the no-smoking rule, so Doru should decide on it.
+- Left for Doru to decide: TYPE=TASTEAZĂ uses 'clapele' because the natural word 'taste' repeats the answer root, and the EN for ZEN says 'from Japan' (it started in China).
+- Doru should check that wording.
+- The DRUNK=BEAT card in this batch is about alcohol, which the guide bans, so Doru may want to remove it rather than just edit it.
+- Please check that you are happy with „ciută” for STAG/STAGS and with my rewrite of SQUEEZE.
+- I left it, since that decision is Doru's to make.
+- Please check two cards: CLEAT=TACHET may be the wrong Romanian answer word for a boat cleat, and CHAMPAGNE (Limousines, Grand Prix) is an alcohol word, which may break the no-drinking rule.
+- One card for Doru to check: SOBER=TREAZ (Car safety) defines the word through alcohol, which may break the no-drinking rule.
+- I left it unchanged.
+- Doru should decide on two cases I left unchanged: OFFICE=BIROU (the RO repeats "birouri" for desks) and PUSH START=ÎMPINGERE (the RO repeats the answer word "împingere").
+- Doru may want to check two calls: SHELF=RAFT, which I redefined as a single board instead of a whole rack, and SHOULDERS, where I replaced "top parts of the body" on both sides.
+- Doru may want to check WINE=VIN, a drinking word in a kids' deck; I left it unchanged.
+- Doubts I left alone: MARKERS=CARIOCI calls them "pixuri", and JAM=GEM mentions bread only in the Romanian.
+- FACE PAINT=PICTURĂ PE FAȚĂ still says "on your face" because that is hard to avoid, and DIARRHEA now says "scaunul e lichid"; Doru may want a softer word there.
+- Doru may want to decide whether CASINO, CHAMPAGNE, COCKTAIL and CIGARETTE (rule 7: drinking/smoking/betting) belong in a kids' game at all.
+- MULLED WINE (a drink for grown-ups) and MURDER (Orient Express) are left as they are, but given the no-drinking/no-scary rule, Doru may want to decide whether to keep those cards at all.
+- RUM=ROM is still a card about an alcoholic drink, which goes against the no-drinking rule, but I left it unchanged because the definition is neutral; Doru may want to drop the card.
+- STAG's English dropped "male deer" to match the Romanian, which can't say "cerb", so Doru may prefer another fix.
+- I left all three for Doru to decide.
+- Several cards in drink-related topics are about alcohol (BAR, BEER, BEER HALL, BREWER, BREWERY, APERITIF), which breaks the no-drinking rule; definitions can't fix that, so Doru should decide whether to keep those words.
+- I left them as they are for Doru to decide.
+- Not changed but worth a look: DAIQUIRI=DAIQUIRI (Havana) is a rum cocktail, which breaks the no-drinking rule, so the card itself may need to go; DOG RO says 'mulți oameni' plus 'animal de companie' (repeats 'animal'), left as is.
+- These cards break the no drinking/smoking/betting rule in the word itself, so I left them as they are for Doru to decide: CASINO, CHIANTI, CIGAR, CIGARETTE (its definition also says 'sold behind the counter'), COCKTAIL, plus COCA as a borderline case.
+- HOOKAH (a smoking pipe) is unchanged, so Doru may want to decide if that word belongs at all.
+- RUM, SAKE and PUB are about drinks by nature; I left them neutral and unchanged.
+- Three things for Doru to decide: OIL=ULEI is also used in 'Olive stall', so I widened it to cover cooking as well as engines; PALINKA=PĂLINCĂ is an alcoholic drink, which goes against the no-drinking rule (left unchanged); the ORCA RO "alb cu negru" was left as is.
+- MEAD (an adult honey drink), LOTTERY (betting) and LIGHTER/MOBSTER break the no-drinking/betting/scary rule, so you may want to drop these cards; I left them unchanged.
+- I left STEIN (beer), TAVERN and TASTING (Porto) mentioning drink as they were, since that is what the words mean, but they are worth a look under the no-drinking rule.
+- Open doubt, left unchanged: ALLEY=ALEE.
+- BEER/BRANDY cards mention drinks; I left them as they are.
+- I left TOBACCO, WHISKY, WINE and TOAST alone, but their definitions are about smoking or drinking, so Doru may want to drop or rethink those cards.
+- Not changed, but Doru should look at them: CASINO (gambling) and CIGAR (tobacco) go against the rule against betting and smoking content.
+- Left unchanged for Doru to look at: NOBLE's "de seniori și doamne" reads a bit like a calque, and MUSTARD's "iute" for "tangy" could be questioned.
+- I did not change these possible drink-related cards, which Doru should check against the no-drinking rule: HONEY WINE=MIED, HOPS=HAMEI ("used to make beer"), KUMIS=CUMÂS, and HOOKAH=NARGHILEA (smoking).
+- They are worded as "grown-up drink" and I left them alone, but under the "no drinking" rule Doru may want to drop or replace them.
+- One doubt is left unchanged: DISTILLERY=DISTILERIE (Barbados) is about making rum, which may break the no-drinking rule and needs Doru's call.
+- Not changed, for Doru to decide: SASH=EȘARFĂ on the kaftan, where "brâu" would be the better answer word; TAGUS, where the definition leaves out Portugal; and SHIP=CORABIE "plutește", which only means floats.
+- Doru may want to check whether BET=PARIU, BEER and BREWERY are allowed under the no-betting/no-drinking rule; I left them unchanged.
+- VODKA, WHISKEY and WINE are still about drinking; I didn't change them because they can't be defined without it, so Doru may want to remove those cards.
+- WEAVING now uses „stative” for loom; worth his check.
+- I left it unchanged because that is a decision about the word list, not the definition.
+- Doubts left unchanged: GUILLOTINE and HANGING still mention punishment, which may be too dark for kids, and HOLSTER uses "teacă", which usually means a sword sheath.
+- Some had a side that added or left out a fact, and a few used the wrong word: mushroom called a plant, clătite as "prăjituri", "țesături" for nets, "goluri de pe creneluri" for merlons.
+- Doubtful ones for Doru: MUSHROOM RO, where I avoided saying "plant" and "fungus" and the new wording is a bit plain, and NUMBER, rewritten on both sides as "a word or sign that tells how many".
+- Doru should look at two cards I left alone: RUM=ROM ("strong alcoholic drink") may break the no-drinking rule, and QUILL=PANĂ repeats the answer word ("pana") in the Romanian.
+- Doru should decide whether WHISKEY=WHISKY and WINE=VIN fit the no-drinking rule; I left those cards unchanged.
+- Questions for Doru: (1) STOVE: I dropped "cook" from the English, because sobă suggests heating, but the Workers' homes topic may want cooking kept on both sides.
+- Doru should check four by eye: EVIL (both sides rewritten so the RO no longer repeats 'rău'), GAZEBO=FOIȘOR (a foișor is usually wooden, not a tent), ENGLISH=ENGLEZ (the definition describes the language, while the answer word is the adjective/person form; left as is), and the mixed Isus/Iisus spelling between EUCHARIST and GOSPEL.
+- Doubts for Doru: CANOE says "vâsle" where "pagaie" would be more precise, and BEAN=BOB now names "Noaptea a Douăsprezecea", which may need a check; I left both CANOE and the beer and brandy cards unchanged.
+- Two cards to check yourself: LIQUEUR=LICHIOR names alcohol, which the guide's no-drinking rule may exclude from the game, and LINGERIE=LENJERIE may not suit a kids' game; I left both unchanged.
+- Doubtful ones to look at: MOLD=FORMĂ (hard to avoid "formă"), PASSPORT ("carnețel"), and MEAD/MULLED WINE, which I left alone even though they are about alcoholic drinks.
+- PLUM BRANDY, RICE WINE, SAKE and RUM are alcohol cards I left unchanged, so Doru should decide whether they stay.
+- Doru should look at four RO fixes that changed the meaning: ALTAR#2 ("din fața bisericii" meant outside the church), BAG ("husă" is a cover, not a bag), ARAB (deserts were called "țări"), and BLESS (rewritten from "When…" to an infinitive).
+- Several cards are about drinks for adults (BEER, BRANDY, BEER HALL); the drinking rule may apply to them, but I left them unchanged because that is a choice about which words to keep, not about the definitions.
+- Doru may want to check both of these.
+- Doru should decide on the alcohol cards, which conflict with the no-drinking rule and which I left untouched: TEQUILA, VODKA, WHISKEY and WINE.
+- I changed DRINKING=BĂUTURĂ, which named wine/brandy, to a neutral wording, but DRUNKENNESS=BEȚIE, GALLOWS=SPÂNZURĂTOARE and EXECUTION=EXECUȚIE can't be fixed by rewording their definitions: Doru should decide if these cards stay in a kids' game.
+- I left both definitions as they are, but Doru may want to drop those cards.
+- I added LEVERET: the RO said "abia născut" (newborn) but the EN only says baby, so I changed it to "Un iepure foarte tânăr.", the same fix Doru approved for PUP.
+- Doru may want to check KEEN=FIN: "Foarte ascuțit" for smell can sound like "pungent" in Romanian, and that wording was already in the original card.
+- Please double-check the folk-flavored ones: GRIFFIN 'năzdrăvană' and KEEL 'ca o șira spinării'.
+- I left two cards unchanged that may break the no-drinking rule: TIPSY=TURMENTAT says "after drinking too much wine" and WINE=VIN is "for grown-ups".
+- Doru should decide whether they stay.
+- Three things to look at: PALINKA=PĂLINCĂ and MASH=BORHOT are about alcohol, which rule 7 bans, but I left them as they are because removing cards is outside this pass.
+- Please check three by hand: PLUME=PANĂ, where I changed "fulg" to "penaj" because the answer word rules out "pană"; SACK=SAC ("Pungă mare" is a little odd, but I left it); and the plum brandy and rum cards, which are drink words, though their definitions already say "for grown-ups" where it was written.
+- Doru should decide on two drinking-related cards: STILL=ALAMBIC still says 'strong drink' (left as is), and I made SHOT GLASS=PĂHĂRUȚ drink-neutral ('holds just a sip').
+- Two things for Doru: BULL=MASCUL drops "male" on purpose, because the Romanian can't say it without repeating the answer.
+- FIORDLAND now says "long, deep bays" / „golfuri lungi și adânci” instead of "fjords", so it doesn't repeat the answer word; Doru may prefer to say fjords anyway.
+- Doru may want to check MUSHROOMS: I kept "Ființe moi…", which is correct but a little unusual to say to a child.
+- Doru may want to check SMELL; I reworded both sides so neither repeats the answer word.
+- Doru should look at two cards: ATTENTION now defines the "getting attention" sense to fit its example, and BUSH=TUFIȘ now means a thicket so it differs from BUSH=TUFĂ.
+- Doru may want to look at KICK=LOVITURĂ ("izbitură"), which I kept.
+- Doru should know two things: FIELDS now uses "pământ deschis", the same as the existing FIELD card.
+- For Doru: the RO for PROBOSCIS says "fluturele" for a moth.
+- I left it because the example uses "fluturele" too, but "fluture de noapte" would be more exact.
+- PRISM ("bends light into one strong beam") is left as is.
+- It is right for the Lighthouses topic, but Doru may want to check it, since in everyday use a prism splits light into a rainbow.
+- In the cards the writer left alone I found nothing that needed a fix; Doru may still want to check MAT=ROGOJINĂ (the RO now says straw to match EN, though rogojină is traditionally woven from papură).
+- Things Doru should know: on DOGS=CÂINI the Romanian side also repeated the answer word, so both sides now say "Strong animals" / "Animale puternice".
+- Doru may want to look at two changes I kept: GLUE drops 'sticky' from the English because the Romanian can't say 'lipicios', and HOOK #2 and #3 now say 'curved piece of metal' so they don't repeat the answer word.
+- I left it because it shows the same idea as the EN's "brushing", but Doru may want to look at it.
+- Doru should know that RUM=ROM is defined as "a strong alcoholic drink", which goes against the no-drinking rule; I left it for him to decide.
+- For Doru: WHISKEY=WHISKY (Peat bogs) is about alcohol, which breaks the no-drinking rule, and changing the definition can't fix it, so he may want to remove the card.
+- Doru may want to look at HARE: the EN dropped "like a big rabbit" because the RO can't say "iepure" (rule 6), and HELMET RO "Pălărie tare" is a bit odd but was left alone.
+- Doru should know that the DOWSER definition now says "nuia în formă de furcă", but its example sentence still says "nuia despicată", and examples were not changed.
+- Doru should know that the unchanged CASINO=CAZINOU card is about games played for money, which the guide's no-betting rule may forbid, so it's his call whether to keep that card at all.
+- I added no new fixes: I skimmed the 413 cards the writer left alone and found no real problems.
+- For Doru: a few keys look off, but I left them alone because keys are outside this pass.
+- Note for Doru: POINTED's EN now says "thin tip" so it matches the RO, which cannot say "ascuțit"; SACK's RO "pungă mare" for a grain sack is a bit odd, but I left it unchanged.
+- Doru may want to check a few choices: the LUNCHBOX EN now says only "a set of pots … to work", to match sufertaș.
+- Doru should look at two cards.
+- Doru should know that the writer's changes stop at CANOLA (the batch has 477 cards), and I found no clear EN/RO mismatches in the cards it left alone.
+- Several cards are about drinks for adults (ALE, BEER, AMARETTO, BELLINI, BRANDY, BAR), which may break the no-drinking rule, but I left them unchanged.
+- For Doru: on GRAFT=ALTOI the RO now defines the noun "altoi" to match its RO example, but the EN example uses the verb "graft", and there is also a separate GRAFT=ALTOIEȘTE card, so the pair itself may need a look.
+- I added no fixes to the cards the writer left alone.
+- Doru may want to look at COMPOST, which the writer aligned to his fertilizer decision, and at CHICKEN, now „carnea unei găini tinere” to match the English 'young hen'.
+- Doru may want to look at the word choices BAR, BEER and BUTT=MUC (cigarette), which touch the no drinking/smoking rule; I did not change them because this pass only covers definitions.
+- Doru may want to check COZY and CRISP, where the English was changed to match the Romanian.
+- For SHEARS, the RO stopped saying "foarfece" so it no longer repeats the answer word, and I changed the EN to "A big tool with two blades" to match; Doru may want to check that one.
+- Doru may want to look at that card.
+- Doru should check STARTLE=TRESARE: the EN means to make someone jump and the RO means to jump yourself, so the facts differ, but each side is right for its own word and no rewording fixes that.
+- Doru should note that TOAST now leaves out 'bread' in EN to match RO, which can't say 'pâine' (answer-word rule).
+- The 5 drops are CHEW, COLLAPSE ("se prăbușește în sine" is standard), DAZZLE (taste only), DEXTRE ("în afara stației" loses "on the outside of") and CROPS ("cultivate" repeats the answer word CULTURI); Doru should look at DAUGHTER, where both the EN and RO definitions were rewritten.
+- Doru should look at GRADES: "calificative" is the Romanian word for primary-school grades only, so I used "aprecierile".
+- Doru may want to check the writer's 43 lines; it is a higher change rate than the guide's 5–15%, but each one fixes a real calque or a mismatch between EN and RO.
+- I found no clear problems in the cards the writer left alone.
+- Kept 36, fixed 1 (CATFISH RO is now "una dintre specii poate produce electricitate" instead of "unul dintre soiurile lui"), dropped 0, added 0; I found no clear problems in the cards the writer left alone.
+- Doru should check two things: CONSTIPATION RO now says "să faci caca", the same kid register as the EN "go poop", and the CHAMPAGNE card (wine) sits in this batch, even though the guide bans drinking topics.
+- Doru may want to look at the 'Faptul de a fi' → 'Când…' rewrites (PRECISION, PROXIMITY, SAFETY) and at 'îndoaie lumina' in REFRACTOR, which matches PRISMS.
+- Doru may want to look at 54 changes out of 477 cards, about 11%.
+- The original cards the writer left alone had no clear problems.
+- Doru should know that MALT and MUST had beer and wine taken out under the no-drinking rule.
+- Doru should look at two content points I did not change: ACTIVATOR and BORAX translate slime as "mâzgă" (Romanian kids usually just say "slime"), and BRANCH now says "group" in Romanian but still "line" in English.
+- I added nothing new: I found no clear problems in the cards the writer left alone.
+- Doru may want to look at HUM: the English no longer says "buzzing", so it matches the Romanian, which can't use the word without repeating „bâzâie”.
+- The BEER, BET=PARIU and BOMB cards still touch the "no drinking/betting/scary" rule, and Doru should decide whether those words stay.
+- Doru should know that DRUM=TOBĂ's EN went from "toy" to "instrument" even though the topic is Toy factory, and that DRIVE=UNITATE says disks in EN but dischete in RO; I left that one alone.
+- Doru may want to check WINE ("a drink for grown-ups") and TOBACCO against the no-drinking/smoking rule.
+- That is a word-choice question, not a definition fix, so I left both alone.
+- Doru should check KNOB (RO "rotiță de reglaj", chosen to avoid repeating the answer word BUTON) and MASK (RO now "O bucată de material…", where the EN just says "A cover").
+- I found no clear problems in the cards the writer left alone.
+- I added none: the 393 cards the writer left alone had no clear EN/RO mismatch or bad Romanian.
+- The ANTENNAE card needs Doru to choose between "crevete" (m.) and "crevetă" (f.) for the whole pack.
+- Doru may want to check SLIM ("Plat și deloc gros"), which keeps the fact "thin" without using the answer word.
+- Kept 35, fixed 4 (HILLSIDE, HINGES, HOUNDS, ISOTONIC: RO reworded), dropped 0, and added 1 card the writer missed (HENS=GĂINI: RO now says "Femelele cocoșului", like the HEN card Doru approved).
+- Doru should know that "citrică" is used as a singular noun across several cards (LEMON, KUMQUAT, GRAPEFRUIT); I left it alone because it is the house style.
+- Two things for Doru: COMPOST now says "fertilizer" to match his approved wording, but COMPOSTABLE still says "rich soil".
+- DISTILL was changed to drop the 'make it stronger' (alcohol) hint for the Plums topic, and EARTH was made general instead of 'around the cellar'; Doru may want to look at both.
+- RO never said it, and pălincă is also Romanian, but the card's topic is Hungarian food, so Doru may want to check it.
+- For Doru: PORK=PORC still says "Carnea de porc", which repeats the answer word, and I found no clean fix.
+- Doru may want to look at WINGS and VEAL, the freshest rewrites.
+- Doru should know that STOUT=BERE NEAGRĂ and SOMMELIER are about alcohol in the card itself, so changing the definitions cannot fix that.
+- One for Doru: BITTER now uses a new EN definition, 'strong taste that is not sweet', because 'sharp/înțepător' meant pungent, not bitter.
+- MUG=CANĂ follows Doru's approved "Ceașcă mare" wording.
+- OLD NOTEBOOK now uses "carnet" to avoid repeating the answer word "caiet", but a carnet is a smaller notebook, so Doru may want to look at it.
+- Doru should know this batch has HANGOVER and HAPPY HOUR, and both are about drinking.
+- Doru may want to check CAVE, where both sides were reworded.
+- Doru may want to look at the alcohol cards in this batch (MALBEC, KIRSCH, MARGARITA, MARTINI, LIMONCELLO, LIQUEUR, MARSALA, MEAD).
+- Two calls for Doru: SEATS EN changed to "Chairs or benches" so the RO can avoid repeating LOCURI, and RODEO RO "prind vițeii" was left as it was.
+- Doru should check DIGESTIF: the card is still about an after-dinner drink, even though the writer softened the wording.
+- Doru should note that SMOKING=FUMAT is a smoking card in a kids' game, and STEMS=TULPINI defines tulpini as "codițe", which is borderline.
+- I left both unchanged.
+- One for Doru to check: TIKKA and YAKITORI now say "la grătar" instead of "fripte", which is more precise but close to a taste change.
+- Doru should check FENCE, where I changed the English too ("wall" to "barrier"; the Romanian now says "împrejmuire"), and EVAPORATE, where I removed the false "water into air" from both sides.
+- For Doru: the writer removed "alcohol" from HOT TODDY=GROG, but grog itself is an alcoholic drink, and KIRSCH, LIMONCELLO and LIQUEUR are also alcohol cards.
+- SODIUM, SULFUR (rotten eggs), SHELL (hazelnut, not walnut) and SOUR CREAM correct facts, so Doru should look at those.
+- Doru should know that the WHISTLE=FLUIERĂ definition now says "ceainic", but its RO example still says "Ibricul fluieră", and examples were out of scope for this pass.
+- Doru may want to look at REFRESH/REFRESHING ("alungă căldura" avoids the answer word răcor-) and ROLLER SKATES ("te dai rulând").
+- Added COMPOST=COMPOST, changing 'rich soil' to fertilizer/îngrășământ to match Doru's approved COMPOST wording.
+- Doru should check that this is the same card or the change he intended.
+- Doru may want to check BEER=BERE and ASHTRAY=SCRUMIERĂ in this batch against the no-drinking/smoking rule.
+- Doru may want to check NOTARY's wording and the "o dată" vs "deodată" question, which still applies to the MEAL and MOUTHFUL cards (left unchanged).
+- COMPOST and CUSTOMS just apply the changes Doru already approved.
+- CHAUFFEUR uses the same stiff "ca meserie" wording as the old DETECTIVE card, but I left it as a taste point.
+- I added 2 cards the writer missed, TEDDY and TOMATOES, whose RO repeated the answer word; for TOMATOES I removed "red" from both sides and added "used in salads and sauces" to both, so Doru may want to check that card.
+- For Doru: PIPE=PIPĂ is defined as "used for smoking tobacco", which goes against the no-smoking content rule.
+- I left it alone because it is a question about keeping the word, not about its wording.
+- Doru may want to check SHUT ('A face ca ceva să nu mai fie deschis'), which avoids the answer word but reads a little stiff.
+- Doru may want to check CAP=ȘAPCĂ: it is kept as "O pălărie moale…", but a șapcă is not really a pălărie.
+- Doru may want to check MIRROR#2, where the EN and RO now say "shiny disc" to avoid repeating "mirror", and MURKY, where the EN changed to "muddy" to match the RO "cu mâl".
+- I dropped HORSE and HORSES because "pe care călărești" is correct Romanian, not ungrammatical as the writer said, and I found no clear problem in the 427 cards the writer left unchanged.
+- I left one thing open for Doru: TWIN, TWINS and TRIPLETS say „în aceeași zi” in Romanian but "at the same time" in English, which is close but not exactly the same.
+- Doru may want to check SHAVE=BĂRBIERIT, which still says only "cu briciul", and SEESAW=BALANSOAR, whose answer word usually means a rocking chair.
+- I added nothing: I found no clear problems in the 405 cards the writer left unchanged.
+- Doru should know that the CITRIC definition now says "fâsâie", but its RO example still says "sfârâie" (sizzle), and examples were off-limits.
+- Doru may want to check "a drege" (MEND) and "Haine de corp" (LINGERIE), which are correct but a bit old-fashioned.
+- Doru should know that PLUM BRANDY=ȚUICĂ (a drink) is in this batch, even though the guide says no drinking content.
+- Doru may want to check GRADES=NOTE, where the RO says "Calificativele", which in Romania means something different from note.
+- Doru may want to check SPORTS BRA: "bluziță mulată" is the closest neutral RO for "snug top", but it is not perfect.
+- Doru should know that TRUNKS=SLIP DE BAIE defines the word as shorts on both sides, but a "slip" is briefs.
+- Doru may want to check BRAY's „i-a, i-a” against „i-ha”.
+- Doru may want to look at two cards no one changed: SMOKING=FUMAT and SOBER=TREAZ touch on the guide's no-drinking/smoking rule.
+- Two fixes Doru may want to look at: SHOT=CADRU now reads "fără întrerupere, de la pornire până la oprire", and SANDBAG now says the bags are stacked "unul peste altul".
+- Fixes to check: BASIL now trims the EN to "A fragrant herb…" instead of adding „miros dulce” to the RO; AZTEC uses „a domnit demult în Mexic”, because „a stăpânit Mexicul” overstated it; BATTERY uses „energie electrică” rather than „curent”.
+- Doru may want to look at two cards I left alone: POST=STÂLP still uses „par” the way POLE did before its fix, and NOTEPAD=CARNEȚEL says „Caiet mic” for a notepad.
+- Doru may still want to look at MOM=MAMĂ, whose RO „Femeia care e părintele tău” is a bit stiff, but I left it unchanged.
+- Doru may want to look at the reworded CUSTOM and CUSTOMS: they now say „de regulă” because both „de obicei” and „în mod obișnuit” are too close to the answer word OBICEI.
+- Doru may want to check the STICKY wording, where both sides now add "like glue".
+- He might also check SIGN=PANOU, where the writer replaced "tablă" with "placă".
+- Worth a look from Doru: TENURE now says "at a university" in RO, but "titularizare" in Romania also covers school teachers, and VACUUM "trage praful" became "absoarbe", which is close to a taste change.
+- I didn't change it, but the unchanged cards BEER=BERE (a drink) and BET=PARIU (betting) break the guide's no-drinking/no-betting rule, so Doru should decide whether those cards stay.
+- Doru: RHYME's Romanian example still says „Lună și mână fac o rimă”, but those words don't really rhyme, so that example needs a hand fix (the definition now uses soare/floare).
+- Doru may want to check DARE (the new Romanian adds "ca să vadă dacă îndrăznești") and CRADLE (the English changed too).
+- Doru should check two choices: HOMETOWN keeps the Romanian "născut și ai crescut" (that is what "natal" means), so I added "born" to the English instead; and FREERIDE uses "praguri înalte" for "drops", because "căderi" would read as crashes.
+- Fixes for Doru to check: the writer's OUT=ELIMINAT EN used "Put out", which repeats the answer word, so it is now "Removed from play…".
+- Doru should know two things: TOTE=TOTALIZATOR now says "information" instead of "odds" because odds are about betting, but the word itself is a betting machine, so he may want to remove the card.
+- Doru should know that BEER=BERE and BET=PARIU are still in this batch, and the guide bans drinking and betting topics.
+- That is his call on content, so I left those two cards unchanged.
+- HARD HAT RO now says "pălărie tare" to avoid "cască", which matches the existing HELMET card; Doru may want a different word in both cards.
+- Doru may want to look at MAGNETS (now "iron", a factual fix), LIMB (mână changed to braț), and LION/LEOPARD (pisică sălbatică changed to felină).
+- Doru may also want to look at CUPS=PAHARE#2, which still repeats its answer word on both sides; I left it unchanged.
+- Doru may still want to check both cards: "ochi de apă" can sound more like a small pond than a street puddle.
+- Doru should know that BAR and BEER mention drinking ("beau ceva", "băutură pentru adulți"), which may clash with the rule against drinking content; I left these cards as they are because they are outside this pass.
+- Added: RIDGES=ZIMȚI, where the RO left out "bottle".
+- Doru may want to check SEATS, which now has new wording in both languages, and the already-existing RAISE card, whose "stake/miza" with chips sounds like betting.
+- For Doru: TRIGGER now says "press" on both sides, since the Romanian can't say "tragi" without repeating the answer word.
+- Doru should know that the CHAMPAGNE, COCKTAIL and CIGARETTE cards are in this batch even though the guide's rule 7 bans drinking and smoking, so whether to keep those words is his call.
+- I left two possible issues unchanged for Doru to check: SPIN=ROTIRE still says „în jurul tău”, and SOCKS uses „Haine”.
+- Doru may want to look at HOSPITAL=SPITAL: in both languages its definition describes a care home more than a hospital.
+- Doru should know that both sides of ORGAN GRINDER still say "music box" for what is really a barrel organ (flașnetă).
+- That was left alone because the accurate word would repeat the answer word.
+- Doru may want to look at SAINTS, where "holy" was removed from both sides so the RO does not repeat "sfinți".
+- Doru should know that TEQUILA, WHISKEY and TOBACCO in this batch are about drinking or smoking, which the guide rules out, so he needs to decide whether to keep those cards.
+- Doru may also want to check the original SNUG=STRÂMT: the Romanian word means too tight, while the English means fits close.
+- I left it alone because it is a problem with the word pair, not with the definition.
+- EAGLE=VULTUR uses the everyday Romanian word for eagle and has no definition mismatch, so I left it; Doru may want to check the pair itself.
+- For Doru: COMPOST was changed to say "fertilizer / îngrășământ" so it matches his approved card.
+- CASINO=CAZINOU ("play games for money") goes against the no-betting rule; that is a question about the word itself, so I left it for him to decide.
+- Doru should know that ABSINTHE and BAR=BAR are about drinking, which the guide forbids; I left them alone because a definition fix can't solve that.
+- Added PIPE=PIPĂ (Cubism): the definition was about tobacco, which breaks the no-smoking rule, so it now reads "like the ones in old paintings" — Doru should check that wording.
+- I added none, because the cards the writer left alone had no clear problems.
+- Doru should know that MILLINER's English now says "woman", to match "modistă".
+- I found no other clear problems in the cards the writer left alone, so I added nothing.
+- Doru might want to check whether the ALE=BERE and BET=PARIU cards fit the rule against drinking and betting at all.
+- I found no clear problems in the 374 cards the writer left unchanged.
+- For MARTHA I used "landă" for moor because the old "câmpie" means a plain; Doru may want to check that kids will understand it.
+- Doru should confirm two content choices: DIONYSUS no longer mentions wine (dropped under the no-drinking rule, though wine is his main symbol), and FAIRY's EN lost "tiny" to match RO (the Pinocchio fairy is not tiny), which now differs from FAIRIES=ZÂNE ("tiny … mici").
+- Doru may want to look at HARE (EN loses 'like a big rabbit' so it matches RO, which can't say 'iepure') and HELMET=CASCĂ ('acoperământ' is a bit bookish but correct).
+- Doru may want to check NILE: the writer added "flows north" on both sides, which is true but is a new fact.
+- Doru should know the writer's 30 changes stop at BU… (BUMPS), but the batch has 441 cards.
+- I skimmed every card the writer left alone and found only that one clear problem.
+- Doru may want to check whether the DRUNK=BEAT card (Road safety) fits the rule against drinking content, since now both sides say "too much alcohol".
+- This batch changes 42 of 441 cards, about 9.5%, inside the guide's 5-15% range; this is mostly because the writer turned many stiff verbal nouns into "Când ..." phrases, so Doru may want to check those read well.
+- Doru may want to look at three things: the GAMBLING=JOCURI DE NOROC card, given the no-betting rule; GOGGLES=OCHELARI, whose RO definition begins with the answer word; and FUR HAT=CĂCIULĂ, which is defined as a "pălărie".
+- Doru may want to look at NITRO METHANE, where "dragstere" might be an unfamiliar word for kids.
+- I found no clear problems in the 397 cards the writer left alone.
+- Doru may want to look at the WINE=VIN card ("A drink for grown-ups made from grapes."), since the guide says no drinking content.
+- Doru may want to look at SHADE=JALUZEA ('Capacul' for a plane window shade).
+- RESONATOR still uses 'îndulcește sunetul', which I left as acceptable even though 'îndulcește' was changed in SHOCK and SHOCKS.
+- For Doru: CASINO now leaves out playing for money but is still a casino card, and the unchanged CHAMPAGNE, CIGARETTE and COCKTAIL cards break the no drinking/smoking rule.
+- I dropped GLOVE BOX ("mic dulăpior" was a taste-only change), and the cards the writer left alone had no clear EN/RO mismatches.
+- Doru may want to look at HELMET's "Un fel de pălărie tare" and FURNACE's "Loc închis", because both definitions avoid repeating the answer word.
+- Doru may want to check that 8-year-olds know the word "ciută".
+- For RODEO the writer wrote "cowboii", which is misspelled; I used "cowboyii", and Doru may want to check that spelling.
+- Rewritten: BADGE (only took out "metal or plastic" from the RO and left the EN as it was), BERBER (the EN now reads "A member of an old North African people…"), BLIND (RO: "Lamele subțiri care acoperă fereastra…", since the proposed "apărătoare" was stiff), BREAK (RO: "Odihnă scurtă în timpul lucrului.").
+- Nothing was added: I found no clear problem in the cards the writer left alone.
+- The writer's hyphenated "viță-de-vie" is in the final file; Doru may want to look at that, and at THICK=GROS ("Lat și apăsat"), which I left alone because it isn't clearly wrong.
+- DUTCH was kept in the "Din X sau om din X" form to match CUBAN and CZECH, but Doru may want all three changed to the adjective sense, which is the one the examples use.
+- Doru should check two things: the HOT DOG=HOTDOG change from "Crenvurst" to "Crenvurșt" matches the existing CRENVURȘT answer word, and the writer removed the wine/beer mentions from GAIA and HOPS under the no-drinking rule.
+- Doru should decide whether they stay in the game.
+- Doru should know that OIL=ULEI now also covers cooking oil because the card is in the 'Olive stall' topic, even though its example is about car oil.
+- LOTTERY=LOTERIE (a game of chance) and MEAD=MIED (a drink for grown-ups) seem to break the no-betting and no-drinking rule, so Doru may want to look at them.
+- For Doru: STEIN=HALBĂ is defined as a beer mug, which may break the no-drinking rule; also, EN says stone but RO says ceramică.
+- For Doru: WHISKY, WINE and TOBACCO cards touch on drinking and smoking (guide rule 7), and VULTURE=VULTUR pairs 'vulture' with the Romanian word for eagle ('vulture' is 'vultur pleșuv'); I didn't change these because they go beyond the definitions.
+- Doru may want to look at CASINO and CIGAR: their definitions are fine, but the words themselves go against the guide's rule against betting and smoking.
+- OLIVE=MĂSLIN: "verzi-cenușii" becomes "verde-cenușii", the same color-word rule as the writer's albastru-verzui fixes; MELT is now transitive on both sides to match its example ("the sun melts the snow"), which Doru may want to confirm.
+- For Doru: HONEY WINE ("grown-up drink") and HOOKAH are drink/smoking-related by their word itself, so he may want to decide whether those cards stay.
+- Worth a look from Doru: STAG now reads 'Masculul ciutei' (the old 'căprioarei' named the wrong animal), and SIERRA now says 'along Nevada's western border' on both sides.
+- Doru may still want to look at the alcohol cards VODKA, WINE and WHISKEY under the no-drinking rule; I didn't change them.
+- I found no new problems in the cards the writer left alone.
+- Doru may want to look at CHATEAU=CASTEL, which I left alone: its RO definition uses the answer word "Castel" (and its EN uses "castle"), so it slips past the rule about not repeating the answer word.
+- For Doru: GINGERBREAD English now says "honey and spices such as ginger" so ginger stays in, and ELEMENT is reworded so neither side says the world truly is made of five things.
+- For Doru: QUILL=PANĂ RO repeats "pană" because there is no other word for it, and RUM=ROM is about an alcoholic drink, which breaks the no-drinking rule.
+- I left both for him to decide.
+- Doru may want to glance at EVIL (EN changed from "bad or harmful" to "cruel and causes suffering" so the RO can avoid the answer word "rău").
+- HELMET RO "Acoperământ tare" was kept because it is correct, though Doru may want a less bookish word.
+- At 51 of 459 cards (about 11%), the batch is within the guide's 5–15% target; several of the changes also edit the EN (ADULT, BOYS, ANTLERS, BARN, BAROQUE, BRIM, CANE), so Doru may want to look at those.
+- Fixed: SALT, SALUTE ('a întâmpina' means to welcome, so I used 'a-i face cuiva un semn de respect'), SCRAP, SERIES, SHARD (left out the 'small' that the writer's 'bucățică' added), SIGN and STRING (used 'firul', since 'sfoară' is twine).
+- Doru may want to look at three cards: SORROW ('supărat' can also mean angry), STOVE (the EN no longer mentions cooking) and STITCH ('ochi de ață').
+- Doru should check CHILL ("senzație bruscă de răceală"), since "răceală" can also mean a cold you catch.
+- Doru may want to check two calls: "elastic" for chewy nougat, and "Instrumente de scris" for markers (it replaces "pixuri", which means ballpoint pens).
+- No new problems found in the cards the writer left alone.
+- DRUNKENNESS=BEȚIE is about alcohol by its nature, so Doru may want to decide whether that card should stay in the pack.
+- I added no fixes to the unchanged cards, but Doru should know that BEER, BEER HALL and BRANDY are drinking words, which the guide's rules say to avoid, and that can't be solved by rewording the definition.
+- Doru may want to look at KNEAD/KNEADING: the writer changed "împături" to "îndoi" on 3 cards for consistency, which is borderline.
+- I found nothing new to add in the cards the writer left alone.
+- Doru should know that TIPSY=TURMENTAT is about drinking by its nature, which the guide rules out, so it's his call whether to keep that word at all.
+- MEN now reads "Boys who have grown up / Băieți care au crescut mari", the same as the MAN card, so Doru may want to check that the two match.
+- I checked 41 proposed changes: kept 32, rewrote 7 and dropped 2 (PILLOWS and PLANE, where the original was fine or the new text lost "flat").
+- I added no changes to the cards the writer left alone.
+- Doru should check two words the writer chose: "dascălul" (SCHOOLTEACHER) and "ca un nătâng" (STUPIDITY).
