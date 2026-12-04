@@ -1,0 +1,406 @@
+# Card doubts from the example pass (2026-12-04)
+
+Notes the writer/reviewer agents left while fixing example sentences. Mostly word pairs or scenes worth a look during the manual check (examples show only in Learn). Notes about the mobile check are stale (fixed in 3ee1568).
+
+- Cards I left as they are but Doru may want to look at: ELUSIVE=EVAZIV ('Okapi cel evaziv' sounds bookish), FOCUS=FOCALIZEAZĂ (stiff), GLIDER=PLANOR ('pe cerul cu vânt'), and GRIEF=DOLIU (a sad subject, though the sentence is mild).
+- Doru may want to look at three borderline cards I left alone: CANINE ("Felina cu dinți-sabie"), DOZE (English uses the verb, Romanian the noun "ațipeală") and DOEDICURUS ("își legăna coada" sounds gentle for "swung").
+- Most fixes are stiff or calqued Romanian (word order, 'Ei/Ea' subject pronouns, missing articles) plus a few cases where the RO sentence left out something the EN says.
+- For Doru to decide: the RO cards still say 'Rangerii' (RANGER=RANGER is its own card, so I kept it); REVENGE=RĂZBUNARE ('a buffalo never forgets and wants revenge') and RIFLE ('the ranger carries a rifle') are borderline under the kids rules, but I left them as they are.
+- I left KILL=UCIDE ('A meat eater has to kill to get its food') as it is, but Doru may want to check it against the kids rule.
+- Doru should check a few: ADDER (I took out "death adder"), BLOWGUN (poison darts became a museum scene), BRAY ("wild ass" became "wild donkey") and ARCTIC=ARCTIC (RO now says "zona arctică" because the card's word is arctic, not Arctica).
+- I left these alone and you may want to look at them: SEGMENTS (RO "zornăitoarea"), SKETCH ("He" with no subject named), and SHARD, where "ciob de gheață" is unusual but matches the card's ice definition.
+- Left alone for Doru to decide: 'pasărea teroare' as the RO name for terror birds (also used in URUGUAY), invariable 'emu'/'tatu' with no article, and 'gărgăriță' for weevil, which many Romanians read as ladybug.
+- I left the mild hunting/kill cards (HUNT, KILL, KAZAKH, LETHAL) as they were; Doru may want to look at those for kids-suitability.
+- Doru should confirm two names I used: "sula" for gannet and "pescăruș tridactil" for kittiwake.
+- I left the loon card ANCIENT=ANTIC ("neam antic") and the "pufini" in ATLANTIC (puffin) as they were, because PUFFIN=PUFIN is already a card.
+- I left them because they're common usage, but Doru may want "acvilă" or a different bird name there.
+- I left alone, as borderline: Kiwi/Emu without an article (I fixed Emu only), 'evacuează ouăle' for EVICT, and the hunting/foie gras/gory cards, whose sentences are neutral.
+- Doru may want to look at LOOKALIKE=SOSIE and PARTING=DESPĂRȚIRE, which I fully rewrote.
+- That looks deliberate because these birds have no common Romanian name, so I left them alone.
+- A few sea cards are a little sad or spooky but fit their topic (whale-wax candles, a stranded whale, whale hunting, ghost chains, curses), so I left them for Doru to decide.
+- I left these cards alone but Doru should check them: RAFT=PLUTĂ ("o plută de rațe" sounds like a calque, and "plută… plutește" repeats), RESERVOIR=REZERVOR (Romanian normally says "lac de acumulare"), PUSHY=INSISTENT ("insistent" doesn't quite fit a bird chasing others away), and PEAR=PARĂ (the English names the murre, the Romanian only says "acestei păsări").
+- Doru should check three changes that leave the card's bird topic: SHARD=CIOB is now a broken cup, because 'ciob de os' is not natural Romanian.
+- Two possible doubts I left alone: SPOTTED=PĂTAT ('pene pătate' can read as stained) and the bluebird = 'mierla albastră' naming.
+- Two cards break the kids rules only because of their own words, so I left them for your call: DRAKE (a real person) and DUEL (a sword fight).
+- Doubtful but left unchanged: LANDING=ATERIZARE ("face o aterizare cu stropi") is a little calqued, and LIMIT#2 "reach the limit of clams" is a little clumsy in English; Doru may want to look at both.
+- Doubts left unchanged: the Romanian spelling of seahorse is mixed ('căluți de mare' vs 'căluț-de-mare'), and OTTERS has 'kelp' in English but 'alge' in Romanian.
+- Doru should check that one, along with ROBERTS, which names a real pirate because the word itself is his name (left unchanged).
+- Three had wrong or missing meaning: decompression stops, CAPE where "capul" reads as "head", and the RO for CURE that left out the spa.
+- To check: COBBLES now uses the informal verb "se hurducă".
+- I left CHILLY ("Apa pare răcoroasă") and CRUST ("scârțâie" for crunching salt) alone, but they are a bit loose.
+- I left some cards alone that Doru may want to look at: DRIFT=DERIVĂ uses "adrift" rather than "drift", DROP=CĂDERE ("e o cădere mare") and DROWNED=ÎNECAT ("câmpurile înecate") read a bit odd, and DUEL and DOOMSDAY touch on borderline kid topics.
+- I left the cards with a rifle and a revolver as they are (each gun only hangs on a wall or sits in a holster), and Doru may want to check them.
+- Doru may still want to look at 'Rangerița' (LOGBOOK) and the Evacuation cards LEAVE and ORDER, which I left unchanged.
+- Doubts, left unchanged: the sad-leaning cards VICTIMS (Krakatoa), WIDOW and TOMBSTONE are mild but worth a look from Doru.
+- Not changed but worth Doru's look: BROTH=BULION (in everyday Romanian 'bulion' usually means tomato juice), ANT using 'ulcior' for a pitcher plant's pitcher, and BANDS, whose RO says just 'plantei' instead of naming the snake plant.
+- I left these alone for your call: several sentences use 'crește' where 'cultivă' sounds more natural (DUTCH, GLADIOLUS, FODDER), GOURMET=GURMAND may be the wrong match ('gurmand' can mean a big eater), and FUNERAL may be too sad a word for kids.
+- Doru should look at a few by hand: IMPRESSIONISM, where I dropped Monet's name under the no-real-names rule even though the topic is "Monet's garden"; GRANADA, where I swapped the flag claim for "symbol of the city"; and GREEK, where the RO now uses 'greacă' (the language).
+- I left HACKLE=DARAC as is (darac is really a wool tool), and GRAVE, which is a little sad but the word needs it.
+- Two need Doru's eye: NORMANDY named Monet, a real person, so I replaced the scene, and PANSIES had a Romanian typo ('Panselușele').
+- Borderline cards I left alone: OPIUM (a factual sentence about poppies), PALINKA (only the jug is shown) and MOJITO (only the glass is shown).
+- I left two odd key translations alone because only Doru can change those: PITTED=SCOBIT ('pălăria scobită' reads like 'hollowed out') and the passive 'se repichează' for PRICK OUT.
+- Most fixes were Romanian calques ('iubește' for 'like', 'luminează galben', 'livrarea a venit', 'la capătul adânc') and Romanian sentences that left out a detail from the English.
+- A few gloomy poison/death cards (COMA, COFFIN, DEADLY, DELIRIUM) kept the same scene; only COFFIN's Romanian was reworded, and Doru may want to check whether any of these words belong in a kids' pack at all.
+- Doru may want to decide whether that topic is an exception.
+- I left SECURITY ("lumină de securitate") unchanged because it is borderline: the phrase is a slight calque but people do use it.
+- Two names Doru should check: TITAN=TITAN uses "Titanul de Sumatra" for the titan arum (left unchanged; usually called floarea-cadavru), and TEETH now uses "dioneea" for the flytrap.
+- Doubts left unchanged because the card's own word forces them: GLARE=ORBIRE ('orbirea de la soare' reads stiff), INCH=ȚOL ('un țol de ploaie' is unusual Romanian) and GAP=FANTĂ ('fantă dintre nori').
+- Doru may want to look at these word pairs.
+- Left alone but worth a look from Doru: BREAK=PAUZĂ ('o săptămână de pauză primăvara', where Romanian would normally say vacanță) and ANTIQUE=ANTIC for Grandpa's barometer.
+- I left some borderline Romanian alone because the problem is the card's word itself, not the example: CRAFTS=MEȘTEȘUGURI ("facem meșteșuguri de toamnă") and COUNSELOR=MONITOR.
+- Doru may want to look at those two words.
+- For Doru to check: FIERY=ÎNFOCAT ("apusul înfocat") and DUE=SCADENT (a library book that is "scadentă") are understandable but unusual Romanian; I left both unchanged because the word on the card forces them.
+- Two doubts: ORGANIZER=ORGANIZATOR ('organizator de piele') is odd Romanian for a planner, but that is the word pair, so I left it; and OVERLAY=SUPRAPUNERE stays a bit technical.
+- I left a few dark-themed cards unchanged for Doru to decide on: BODIES=CADAVRE and AUTOPSY (Roswell aliens), ASHES (Pluto discoverer's ashes) and BURIAL (spacecraft burial at sea).
+- One doubt: in SUBJECT=MATERIE I used 'Materia mea preferată sunt științele' for plural agreement, but Doru may prefer to switch both sentences to 'matematica'.
+- Please check RANK=RANG: 'rang' for a place in a ranking is rare in Romanian, so 'ocupă primul rang în clasament' is the best fit I found, and SHROUD=GIULGIU (a burial cloth) may feel dark for kids, though I left it unchanged.
+- Possible doubts I left alone: VELOCITY=VELOCITATE (rare in Romanian, the usual word is 'viteză'), WADE=BĂLĂCEȘTE (wading through vs splashing about) and VINTAGE=CULES; these may be pair or definition issues rather than example issues.
+- Most of the 18 fixes are Romanian calques (give a hug = „dă o îmbrățișare”, make the gas ionized = „fac gazul ionizat”, „vine ca praf”) plus a few pairs where one side dropped or changed a detail (Deep Field, treat/surprise, out of/edge of the solar system); the rest were fine and left alone.
+- I checked all 466 cards and changed 26.
+- I left one doubt alone: ROMANIAN says 'early books' in English but 'primele cărți' (first books) in Romanian.
+- Two cards I left alone are still awkward: ORBITING=ORBITAL ("mișcare orbitală" is stiff, but the word pair makes it hard to avoid) and MAGIC=MAGIE ("e ca o magie").
+- I left FLY's 'care să zboare' unchanged because the validator rejects the natural 'a zburat' (its stem check needs 'zboa').
+- Doubts left for Doru: FAINT=ESTOMPAT ('steaua estompată') and FIERCE=FEROCE ('căldură feroce') read oddly in Romanian, but that comes from the card word itself, not the example.
+- I checked all 466 cards and changed 25, mostly stiff or calqued Romanian ("ține ...
+- Doubts I left unchanged: SETTLER and STRIPE use the plural in their sentences, and "Sonata Lunii" and "bang sonic" are accepted but less common Romanian forms.
+- I kept the War of the Worlds-style WAR and WORLDS cards and the game weapon and torpedo cards, but Doru may want to check them against the kids rules.
+- I left FLASH=FULGERĂ („Lumina fulgeră de trei ori”) alone, but it sounds slightly odd in Romanian and Doru may want to check it.
+- Three cards I left alone but you may want to review for the kids rules: BOMB=BOMBĂ ("The hydrogen bomb is the strongest kind of bomb"), BULLET=GLONȚ (a werewolf tale) and CANCER=CANCER (treating cancer).
+- Doubts I left alone: CHEESE has no issue, but 'bezea' for marshmallow (CUP=CUPĂ) and the bare 'Ea' in the Ada Lovelace code card may be worth a look.
+- I'm unsure about GRIN=RÂNJET: 'rânjet' often sounds like a sneer in Romanian, so Doru may want to look at the word pair itself.
+- Three need a quick check from Doru: LUTETIUM, whose old "last element in its row" sentence was misleading, so I wrote a new one; the RO plural "neutrini"; and the OVERFLOW=REVĂRSARE scene, which I rewrote.
+- Doubts I left unchanged: STATIONARY 'Autobuzul e staționar în stație' sounds stiff in Romanian, and SHOULDER PAD=UMERAȘ (in Romanian 'umeraș' usually means a clothes hanger), but that is the word pair itself, which this pass does not cover.
+- Three need Doru's eye: TETANUS (RO had 'antitetanos', now 'contra tetanosului'), TAN (RO had the adjective 'bronzate', now the noun 'bronz') and THESIS (now 'teză de doctorat', because 'teză' alone reads as a school exam).
+- Left unchanged but worth a look by Doru: BOMB (a police robot checks an old bomb, which may be too scary for kids), AIM=ȚINTEȘTE ("țintește antena" is a little odd) and BRAVO ("over" is translated as "terminat", but Romanian radio may use "recepție").
+- Doubt, left unchanged: CLASSICS=CLASICI uses 'cărți clasice' (adjective form), because 'clasici' as a noun for books sounds odd in Romanian, so Doru should decide whether the card word itself needs changing.
+- I left a few borderline pairs alone: KNOB=CLANȚĂ ("Turn the knob" next to "Apasă clanța", each natural in its language), JUNK=GUNOI ("dosarul de gunoi" for the junk folder) and LUMP=NODUL (a doctor checking the neck for a lump).
+- Doru may want to look at those.
+- I left a few cards as they were but Doru may want to look at them: 96 'Cu ralanti' (works, but 'cu încetinitorul' is more common), 267 (police find a stolen phone) and 358 (a robot finds a disaster survivor).
+- I left NETWORK=REȚEA#3 ('Rețeaua asta dă desene animate') and POSE=POZĂ ('a luat o poză de supererou') alone, but Doru may want to look at both because they read a bit odd in Romanian.
+- Doru may want to look at TUMOR=TUMOARE ('doctor checks the scan for a tumor'), which is neutral but heavy for kids, and VOID=VID ('funcție de tip vid'), since Romanian programmers usually just say 'void'.
+- Two cards (ROGER, SCAM) were two sentences, and I added quotes around on-screen labels (Run, Redo, Seen, Sent, Hello); please check these quote choices: RECEIVER#2 now says „Alo!” instead of "bună ziua", and SEARCH uses „după «panda»”.
+- Two calls Doru may want to check: APRICOTS now says 'soft and sweet' instead of 'chewy' to avoid 'gumate', and AJI only changes 'culoarea' to 'o culoare'.
+- The DISTILL=DISTILEAZĂ example (distilling plums in the village) and the FAMINE example (Irish potato famine) are unchanged but are borderline for the kids rules, so Doru may want to look at them.
+- Doubts I left unchanged: PELLETS=ALICE (shotgun pellets in game meat; borderline for kids) and POLPETTE ("Polpette bunicii" reads a bit odd).
+- Cards I kept but Doru may want to look at: HERO=EROU ('un erou cu chiftele' sounds odd in Romanian), GRID=GRILAJ on waffles, KUTIA=COLIVĂ (in Romania colivă is tied to funerals), and GUINEA PIG=COBAI as a holiday dish, which children who keep guinea pigs might find upsetting.
+- I left some forced word choices alone because changing them would mean replacing the card's own word, so Doru may want to look at them: LIGHT "smântână ușoară" (Romanians say "light"), MEDIUM "gătită mediu", MOIST "brioșe umede" (sounds soggy), MINDFUL "în mod conștient" and MUNCH "mix de drumeție".
+- Left for Doru to decide: FIERY=ÎNFOCAT ('sos înfocat' is unusual Romanian, but that is the decided pair) and 'Fasolea e plină de fibră' (natural Romanian says 'fibre', but the card word is singular).
+- Two doubts for Doru: I wrote 'pide-ul' for one pide (singular), and BUFFALO=BIVOL now says 'lapte de bivol', although 'lapte de bivoliță' is the more usual phrase.
+- Most fixes were stiff or calqued Romanian (porcul dulce-acrișor, Enchiladas acestea, face ca să miroasă), plus a few where the RO left out a detail (24 cm "across", slow cooker) and CHECKERED, whose RO did not use the word CARO.
+- Some cards are vague but not wrong, so I left them alone, for example CATEGORY ("Breakfast is my favorite category").
+- Doru may want to tighten those for the Recipe box topic.
+- Two things for Doru to check: TOPPING=GARNITURĂ uses 'garnitură', which usually means a side dish in Romanian (I left the pair alone).
+- Two cards for Doru to check that I left alone: HANGOVER (the word itself is about drinking alcohol, which may not suit kids) and GARNISHES=GARNITURI (in Romanian "garnituri" usually means side dishes, not toppings).
+- Not checked: JIGGLY (brisket 'tremurător') reads odd but I left it, and MARSHMALLOWS=BEZELE may be worth a word-level look.
+- Doubt: PALATE=PALAT uses 'palat' for sense of taste, which is a calque in Romanian; it is in the word pair itself, so I left it.
+- Two to check: PULL=TRAGE ("Tragem carnea de porc în fâșii") reads like a calque, but I left it because the card word forces it.
+- POUNDING=PISARE is also a bit stiff and was left.
+- Three cards need Doru's decision: BATIK=BATIC (in Romanian "batic" means a headscarf, so the key itself may be wrong), and ALFAJORES/ARANCINI, whose Romanian uses the plural with no article, which I left alone.
+- Doubts I left unchanged: WHISKING 'multă batere' sounds a bit stiff, ZABAGLIONE 'zabaione caldă' may be the wrong gender, and UNDERCOOKED 'negătit' reads more like 'raw' than 'undercooked'.
+- I left CEMETERY=CIMITIR as it is ('Candles glow in the cemetery on a quiet evening'), but Doru may want to check it against the no-sad-content rule.
+- Doru may want to check DENT=ÎNDOITURĂ, because "îndoitură" means a fold more than a dent.
+- That is the key word, so I left it alone.
+- Borderline cards I left unchanged: SING ("cântecul de ziua mea" vs "the birthday song"), SKETCH ("concurent" vs "baker") and SIEGE (siege of Vienna, a mild history mention).
+- Cards I left alone but you may want to look at: GRAVE (a candle at great-grandma's grave may read as sad), HALLUCINATE ("mad honey"), and GOOEY=CLEIOS / GRID=GRILĂ, where the Romanian word fits the scene only loosely.
+- MINI PIES=PLĂCINTELE was left as is, but its RO word reads as "the pies" (plăcintele), not "little pies" (plăcințele), so Doru should check the key.
+- I left BET=PARIU as it is ('I make a bet with Dad: the loser washes the dishes'), but Doru should decide on it, because the guide says no one should be shown betting, even as a friendly family bet.
+- Doru should check two cards I left alone: VIGIL=PRIVEGHI means a wake for the dead, which may be too sad for kids, and WEIGHT LOSS=SLĂBIRE describes a diet snack.
+- I left the borderline cases alone, for example LATE=ÎNTÂRZIAT, which only has the word as the verb form 'au întârziat'.
+- I left IN-LAWS ('Mom's in-laws' = Dad's parents) and INJURY ('eviți rănirea') unchanged, though both read a little stiff; Doru may want to look at them.
+- Doru should look at three of them: POKER, where I removed "Grandpa teaches us poker with buttons" because the buttons act as chips; POUR, where the topic is hot water bottle so I used "termofor" in place of "sticlă"; and NEON, where I swapped "reclamă" for a lamp.
+- Doubts I left unchanged: POWER and QUARTZ (Space heaters) call the heater "calorifer", which is a bit off, and REFLECTION="Îi fac cu mâna reflexiei mele" is slightly stiff.
+- Two cards for you to look at: STAKE=MIZĂ (a card game where the stake is a bowl of popcorn), which I left alone because it is playful and shows no betting, and SWAMP=MLAȘTINĂ, whose Romanian says „casa pe piloni” while the STILTS card uses „piloți”.
+- Two I left alone for Doru to decide: UPDATE=ACTUALIZEAZĂ ('Actualizăm baia cu lumini noi') is a calque, because Romanian rarely uses 'actualizează' for modernizing a room, so the card may need a different RO word.
+- For DOUBLE I wrote "dublul lui"; please check that it sounds right for a person.
+- I left GARTER=JARTIERĂ (the groom tossing the garter) as it was, but it may be borderline for kids.
+- I left both unchanged.
+- Doru should decide one card: BATIK=BATIC.
+- Their sentences are mild, so I left them.
+- Doubts I left unchanged: PINCH=CIUPEȘTE (for a nosebleed, Romanian would normally say "strânge") and PINKY=AURICULAR (kids say "degetul mic"), since the card word forces those forms.
+- Doru may want to look at SHAPE=FORMĂ, where I swapped the odd "my new eyebrows" for a nail-filing scene, and at SLURP=SORBIT, where Romanian has no natural noun for "slurp".
+- Borderline pairs I left alone: WRITING=SCRIERE ("Scrierea mea" sounds stiffer than "Scrisul meu"), TOUPEE=TUPEU (in Romanian "tupeu" mostly means nerve or cheek), and TIRE=ANVELOPĂ on a wheelchair.
+- Doubts I left unchanged: the RO calque 'vânzarea de garaj' (CHAIRS) matches its topic name, and 'tezaurului' for a bank vault (COMBINATION) may read better as 'seifului'.
+- Two I left but you may want to look at: NOTCH#2 uses „crestătură” for a belt hole, which sounds odd but is the card's word, and MOURNING is a sad topic by its definition.
+- Doubtful, so left as is: MEMBER (masculine 'membru' used for Mom), MONTHS ('dă înapoi împrumutul'), MANICURIST ('îi dă mamei cu ojă' does not say 'nails').
+- Left as they were but worth checking: SHEIKH 'basma' (a woman's headscarf in RO) and RIBBED 'reiat' (knitwear usually says 'cu patent'; that is a definition matter).
+- I left a few borderline cards alone that Doru may want to look at: SLEEK=ZVELT used for shoes ("pantofii arată zvelți"), SHOOT=TRAGE ("Trag mingea la coș") and the SKULL pendant.
+- I left some borderline police/security scenes alone (ALIBI, BAIL, BOMB in sniffer-dog practice, BURGLARY, ATTACK by a police dog); Doru may want to look at those for kids-friendliness.
+- Doubts I left alone: TRINKET=BIBELOU hanging from a keychain (a bibelou is usually a shelf ornament), and WORDS=CUVINTE in "Scrie suma în cuvinte" (natural Romanian is "în litere", but the card word is cuvinte).
+- Two doubts: FACTS=FAPTE ('fapte uimitoare despre albine') sounds a bit calqued, but I kept it because the card word must stay; a few police and crime cards (custody, detainee, drugs, thief) are allowed by their topics but may be worth a look for the kids audience.
+- One possible problem I left alone: CONTROL=CONTROL ('a ticket control') isn't natural US English, but the card's word forces it, so Doru may want to look at that pair.
+- I left HELP=AJUTOR alone (911 in English, 112 in Romanian) because the local numbers look deliberate, and also GUN=ARMĂ (a holstered gun) and INTERROGATION=INTEROGATORIU; Doru may want to check those for the kids rule.
+- Possible doubts: OCTANE now says 98-octane gas, and PACK says "Plimbătorul de câini".
+- A few Romanian sentences also left out a detail the English had (down, hooks, seeing, wide).
+- Cards to look at again: MINES=MINE (old war explosives, kept as a neutral sentence), KNOTS (I wrote "frizerul canin" for groomer) and LOTTERY (it only shows the tickets, so I left it).
+- Please check two Romanian choices: „Aloea" (the dictionary's articled form of aloe) and „împrumutăm o zece" for borrowing in subtraction.
+- I kept SOBER=TREAZ ('Only a sober driver can drive the car') and some rescue/war scenes (SOLDIER, SURVIVOR, TENT); Doru may want to check them against the kids rules.
+- I left a few sombre but on-topic examples unchanged: a thief, a theft, an unconscious man with an ambulance, a victim in a car, explorers trapped in a cave.
+- Doru may want to soften these for kids.
+- I left DEATH=MOARTE ("the inventor's death at ninety"), DATE=ÎNTÂLNIRE (a sister's first date) and EXCEPTION/DIMINUTIVE, where each language uses its own example word, unchanged.
+- Doru may want to check the first two against the kids rules.
+- I left two cards for you to check: CHAIR=CATEDRĂ ("She works at the chair of biology" isn't natural US English for this sense) and CRAFT=MEȘTEȘUG ("Meșteșugul nostru de azi e o bufniță" reads oddly because "meșteșug" usually means the skill).
+- Two doubts for Doru: NERVOUS=NERVOS ('nervos' usually means angry in Romanian; I scoped the example to the first day of college but kept the word) and POSE=POZEAZĂ ('Pozăm' could also be read as 'we take photos'; left unchanged).
+- Doru may want to look at LEFTOVER=RĂMĂȘIȚĂ (the pair itself is awkward for a cake scene) and KNOWLEDGE=CUNOAȘTERE.
+- I left some borderline cards alone: RANK "Rangul ei în clasă" and PROPORTION "O mare proporție din clasă" both read a bit stiff, but the card word forces that wording.
+- Open doubt: FOOT=PICIOR and INCH=ȚOL ("are un picior/doi țoli lungime") are grammatical, so I left them, but "picior" as a unit may confuse young learners.
+- I kept SHOUT (shout with every karate punch) and SHAVINGS=TALAȘ (shavings from pencils) as they were, but Doru may want to check both.
+- Two doubts I left unchanged: THUMB says a raised thumb is the sign for the letter "a" (in ASL the thumb sits at the side of a fist), and "Nine is triple three" sounds slightly clumsy in English.
+- I left borderline items unchanged where the card word itself forces an unusual form ('Lacul e plat', 'Lovește cu mai multă lungime', 'O potrivire bună...'), so Doru may want to look at those.
+- I'm unsure about a few borderline cards I left alone: HALT ("facem o oprire"), HOOLIGAN and INSULT (fine for kids?), and HUNTER (spears).
+- I left two borderline cards for Doru to look at: AIR=AER#2, whose example uses "air" as the open sky rather than the trick, and BURST=IZBUCNIRE, where "izbucnire de viteză" is a bit of a calque but hard to avoid with that word.
+- For CHOKE=STRANGULARE (grown-ups only, let go on tap) I kept the example under the kids rules; Doru may want to check that card.
+- Please check SAFE=SIGUR in baseball: the old 'ajunge sigur' meant 'surely arrives', and I'm not sure 'e sigur pe baza a doua' is the usual Romanian commentary phrase either.
+- Doubts I left unchanged: STRANGLE=STRANGULEAZĂ (judo strangling) may be too much for kids, and STROPIRE / AMERIZARE (for a diver) are odd nouns but are the card words.
+- Left as they were, for Doru to decide: BASKET's swords-through-the-basket illusion and BLADES (kids rule), and the many cards that start with an unexplained 'He'/'She'.
+- I left the CRAFTS=MEȘTEȘUGURI sentence alone, but Doru should check it: the Romanian word means skills rather than handmade objects, which is a question about the word pair, not the example.
+- I left them unchanged for Doru to decide.
+- Some cards I left alone but am unsure about: FORGERY ('timbrul era o falsificare' where most would say 'un fals'), GRIN=RÂNJET (sounds a bit sly for Grandpa), HOUSE=CASĂ (the RO uses the diminutive 'căsuță') and HIGH ('Aruncă înalt').
+- Borderline cards left as they were: NOOSE (Hangman) is mild but may be worth a look for kids, and PERFORM=INTERPRETEAZĂ ("interpretează cel mai nou număr") is acceptable but a little stiff.
+- For READY I replaced the literal „Gata sau nu, eu vin!” with the real Romanian call „Cine nu-i gata, îl iau cu lopata!”, which Doru should confirm.
+- SIDE=LATURĂ uses latură for the face of a cube, which is doubtful, but that is the card word so I left it.
+- Doru should check three changes where I picked a new scene: ZERO=ZERO (US tic-tac-toe says 'O', so it is now a points example), TOP=TOP ('top ten') and WOBBLY=ȘUBRED (moved from the funhouse floor to a block tower).
+- I left composer names (Liszt, Dvořák, Handel, Beethoven) and opera characters as they were, since they are the topics.
+- CAMPING OUT ('Datorită campării din noaptea dinainte…') and CORNER ('salută-ți colțul') are borderline, and Doru may want to look at them.
+- I kept those because the topic itself is that person, but rule 4 says no real people's names, so Doru should decide.
+- I left it as it was; worth a look.
+- I left real composer names (Chopin, Bach, Debussy, Liszt, Beethoven), story characters (Clara, Giselle, Prospero) and sad topic words (funeral, grave, illness) alone, but they bend the no-real-names and nothing-sad rules, so Doru may want to decide on them.
+- I left some opera-plot examples as they were (KIDNAP in Rigoletto, MADNESS in Giselle, MACABRE skeletons).
+- Doru may want to check whether they are fine for kids.
+- I left those alone, but they technically go against the 'no real people's names' rule, so Doru may want to make an explicit exception for them.
+- Real names in composer and opera topics (Liszt, Enescu, Vivaldi, Liù, Swanilda) were left as they are, and so were the opera-plot cards TORTURE, TOMB and WOMAN (Rigoletto); Doru may want a kids-rule look at those.
+- Doubts I left alone for Doru: SNUG=STRÂMT ("puțin strâmți" means a bit too tight), STUDENT=STUDENT for ballet-school kids (Romanian would say "elevi"), and SLOWER=MAI RAR (could read as "less often").
+- Rules.md bans real people's names, but I left the composer names (Vivaldi, Chopin, Handel, Enescu, Dvořák, Grieg, Tchaikovsky) in the examples for their own composer topics, as the earlier music batches did.
+- Doru should decide whether that exception holds.
+- I left some borderline Romanian unchanged: "pe un cer albastru" (ALMOND), "Luminile strălucitoare luminează" (BRIGHT=STRĂLUCITOR) and "Combină albastrul cu galbenul cu pensula" (BLEND=COMBINĂ).
+- Doru may want to look at those three.
+- Doubt: CREATION=CREAȚIE in the Sistine sense never reads perfectly naturally in Romanian, so Doru may want to check 'Tavanul arată creația lumii.'
+- Left unchanged but worth Doru's eye: REVOLVER (sheriff's holstered gun in a Westerns card), REVENGE (Hamlet), SACK=JAF and the Saxon soldiers with shields, all mild for kids 8+.
+- For Doru to decide, nothing changed: the RO side says 'plastilină' where the EN side says 'clay' on LUMP=COCOLOȘ and MOLD=TIPAR, and MESH=PLASĂ uses 'plasă' as a bag.
+- Some cards I left unchanged may still need Doru's judgment for kids: PLAGUE (the city closed), POISON (a poisoned goblet), NUDE (a room of nude paintings) and PISTOL.
+- I left a few borderline Romanian phrasings alone for Doru to judge: HANDMADE=ARTIZANAL ('felicitări artizanale'), INJURY=RĂNIRE ('îl feresc de rănire') and 'macrame' in HAMMOCK.
+- I left SNAKE=ȘARPE as is ('rolled the clay into a snake' uses the shape, not the animal), so Doru may want to check it.
+- Doubtful but left alone: WASHABLE "fir lavabil" ("lavabil" is normally used for paint) and WESTERN "cowboy călăresc" (correct by the official spelling rules, but it reads oddly).
+- I kept a few cards on purpose that Doru may want to look at: BOMB (a hero throws a bomb into space), BANK (someone steals money from a bank), BULLETS (silver bullets against a werewolf) and BET (a race bet in a tale).
+- Two Romanian sentences left out something the English says (Rapunzel, "dark blue").
+- Things to decide: CLOCK now says "littlest goat" instead of "kid", because "kid" read as a child.
+- Some cards may be worth a look for kid tone, though I left them as they are: FUNERAL (Beowulf), GALLOWS (Odin), HOUND howling, Gulliver's ageing immortals.
+- DOOM=PIEIRE is unchanged: its English example uses "doomed" rather than the noun "doom", but the validator rejects "doom" as a dictionary name (DOOM is a Romanian dictionary), so that card can't use the noun until Doru decides.
+- I left some cards with off-topic scenes alone, such as SCORCH (an iron in a dragons topic) and RIDER (a horse in a dragon riders topic).
+- I checked all 455 cards and changed 21 (about 5%), saved in /private/tmp/claude-501/s/571958447472/scratchpad/natex/out/stories-06.w.jsonl.
+- Doubts I left alone: MOONLIGHT 'în lumina de lună' (stiff, but it is the card's word), OLIVE 'pom de măsline', and PLAGUE (an adult theme, but not graphic).
+- I left a few borderline police and military cards unchanged (AMMUNITION, BODY ARMOR, ARREST, BARS on the van) for Doru to decide on, plus ANTIQUE=ANTIC, where 'mașina antică' sounds odd next to 'de epocă'.
+- Doru may want to check that card.
+- I left WAGER=RĂMĂȘAG alone (a myth bet that makes the dwarves craft treasures), but Doru may want to check it against the no-betting rule.
+- Doubts I left alone: HOL DE BLOC reads oddly as 'pe holul de bloc' but the word has to be used; HOMEMADE=ARTIZANAL feels odd for a soapbox cart; FUSE=FITIL (lighting explosives) and GAMBLING are allowed under the rules but are worth a look against the kids rules.
+- One open question: FASTEST LAP=TUR RAPID uses 'cel mai rapid tur', so the two card words are not side by side; it is natural, so I left it.
+- Two cards I left alone but am unsure about: NAPPING=MOȚĂIALĂ puts the noun in the verb form "moțăie", and LAWN=GAZON says "trencher" in English but just "Mașina" in Romanian.
+- Doubts I left unchanged: OCTANE=OCTAN ('benzină cu octan mare' sounds odd, the usual phrase is cifră octanică) and RAFT=PLUTĂ ('plută galbenă de cauciuc', where Romanian would normally say barcă pneumatică).
+- Both may need Doru to look at the word pair itself.
+- I left alone a few borderline cards Doru may want to look at: SLINGSHOT=PRAȘTIE ('Cu o praștie' is literal racing slang), SLEEK=ZVELT (zvelt for a car) and STANDSTILL=STAGNARE ('a ajuns la stagnare').
+- Possible ones I left alone: ANVIL's RO uses the English sound 'Bang!', BERRIES=BOABE sounds odd as a word for berries, and BELL=SONERIE 'Sună din sonerie' is a bit unusual.
+- The batch was mostly clean: the 13 changes (about 3%) fix a few Romanian sentences that left out something the English had (bunk bed, hut), some stiff or word-for-word Romanian (CONFUZ, CANNON, COWS, COMPARTMENT), and some clumsy English (CAMOUFLAGE, CHROME, CAULDRON, CHEMISTRY, COCONUT).
+- Two borderline cards were left alone for Doru to judge: COFFIN (a silly vampire on a dark ride) and CEMETERY (a map symbol).
+- Two cards are left unchanged for Doru to look at: EXECUTION (Place de la Concorde) is about the death penalty by definition, and DEATH (the skeleton on the Prague clock) may be too dark for kids, though both sentences are already mild.
+- Two cards I left alone but you may want to look at: TOWN NAME, where 'our town name' is a little awkward in English, and WAVING=FLUTURARE, where the Romanian uses the verb 'flutură' instead of the noun.
+- I left two borderline cards alone that Doru may want to look at: GROWL (a bear growls and we back away) and FREE/HITCHHIKING (hitchhiking shown to kids as a free way to travel; it fits the card's topic).
+- JUSTICE was rewritten as a neutral scene because the old one pointed to the sad story of the Plaza de Mayo mothers; MOTHERS, MARTYR and MEMORIAL were left as they are and may be worth a quick look.
+- Doru may still want to look at TSUNAMI (the Lisbon disaster) and TOMB, which I left unchanged as mild.
+- I left MURDER=CRIMĂ ('a murder mystery on a train', Orient Express) unchanged, but Doru may want to check it under the kids rules.
+- I left some borderline cards alone because the target word forces the wording: SICK=BOLNAV ('mă simt bolnav'), STUMP=CIOT (sitting on a 'ciot'), SUPPORT=SUPORT ('îmi oferă suport') and SOLD OUT=EPUIZAT ('camere epuizate').
+- Doru may want to look at these.
+- Doubts left unchanged: ABORIGINE uses 'An Aborigine', which Australians now find dated (that's the card word itself), and BRAND reads 'That brand makes sneakers' with no brand named.
+- Doru may want to check a few cards I left as they were for the kids rules: COFFIN (Accra fish-shaped coffins), CEMETERY (New Orleans), CASINO, COCKTAIL and CIGAR.
+- I left a few borderline ones as they were for Doru to decide: PARDON (someone sent home after a pardon), POISON (kept in a locked cabinet), OWL 'țipă' for hoots, and 'Biroul tatei'.
+- Doubts: I'm not sure of the gender of "megalopolis" in MEGACITY ("o megalopolis aglomerată") and I left it alone.
+- Doru may want to check 'lampagiu' (DOUSE) and the gas-station wording (DIESEL).
+- Doru may want to check the sensitive topics left unchanged: GHETTO (Warsaw), FUNERAL (Accra), INVASION and GANGSTER.
+- Open doubts: SADDLE uses the less common form 'șea' as the key gives it, and SECONDHAND in Romanian keeps the hyphen (second-hand).
+- I left alone some cards that are on topic but sensitive for kids: SLAVE, SLAVERY, STRUGGLE (Accra, Zanzibar, Johannesburg museums) and STRANGER, whose taxi safety-tip example is a little odd.
+- Doru may want to look at those himself.
+- Doru may want to check whether those words belong in a kids' pack.
+- Doru may still want a look at historical or mythological names I kept (Artemis, Buddha statue) and at mild fight or weapon scenes (BOXER, BAYONET).
+- Doubts left unchanged: VANTAGE POINT=PUNCT DE VEDERE, where Romanian readers may take 'punct de vedere' as 'opinion'; WOODPILE repeats 'lemne din grămada de lemne'; and TRANSFER uses the calque 'Facem transfer'.
+- I left a few borderline ones alone: INVASION (Normandy, about war), HEADSCARF=BASMA used for a man's head cloth, and HEATHER 'mov de iarbă neagră', which is correct but reads oddly.
+- Left for Doru: MIST=NEGURĂ (Zambezi) uses 'negură' for waterfall spray, which sounds odd, but that is the word on the card, so it is a word-pair choice, not an example fix.
+- Two borderline cards were left unchanged for Doru to judge: SKULL (skulls carved on a wall at Chichén Itzá, possibly scary for kids) and SAFARI, where „jeep" in English became „mașină" in Romanian.
+- Doubts I left alone: TURKISH=TURC uses 'rahat turcesc' (the adjective form turcesc), TRAGEDY on the Matterhorn may feel slightly sad for kids, and 'bățul steagului' (TASSEL) is understandable but informal.
+- Doru may want to look at these, which I left alone: BET=PARIU ("The prize of the bet…") is borderline under the no-betting rule; BURIAL and BETRAYAL touch slightly sad themes; and BREATH ("Fă o respirație…") reads a little like a calque.
+- I left the historical death/divorce/cremation examples alone because they are calm and match their topics, but Doru may want to look at DEATH=MOARTE and DIVORCE=DIVORȚ for the kids rules.
+- Some cards I left unchanged for you to decide: EXECUTION (the queen's execution is mild, but the word itself is about death), GALLOWS and FUNERAL (the words are dark but the sentences are neutral), and GRAPE=STRUGURE (in Romanian 'un strugure' usually means a whole bunch, while the English is one grape).
+- Doru may want to check ROWDY=GĂLĂGIOS ("The saloon gets rowdy on Saturday night"), which I kept but which hints at drinking, and RIVALRY=RIVALITATE, which talks about sports teams although its topic is Age of discovery.
+- Doubts for Doru: MURDER=CRIMĂ is a hard word for kids; I kept it plain as "the murder in the Senate".
+- I left STAB=ÎNJUNGHIE (senators stabbing their leader) as it is because any example for that word is violent, so you may want to drop or rethink that card.
+- Doru may want to look at HANGING=SPÂNZURARE (the Old West judge sentence is mild, but the word is grim for kids), which I left unchanged.
+- One doubt I left alone: VIGIL=PRIVEGHI ('ține un priveghi liniștit'), because 'priveghi' mostly suggests a wake for the dead in modern Romanian, so Doru may want to look at that card.
+- Doubts I left unchanged: BULLET (a silver bullet in old tales) and ASSAULT (the Bastille) may be too violent for kids, and BREATH's 'Trage o respirație adâncă' is a bit calqued but has no natural wording that keeps the word.
+- I left three cards for Doru to decide.
+- Worth a look: mooncake is 'turtă a lunii' in PUFF PASTRY but 'prăjituri ale lunii' in SALTED, so the two cards use different names (I left SALTED unchanged).
+- Please check two cards yourself: LINGERIE=LENJERIE is on a kids' card (Valentine gifts topic), and GRAVEDIGGER/GRAVES/GUILLOTINE are dark topics.
+- I left the feminine forms 'cultivatoarea'/'laureata' as they are, since the guide accepts any form of the word.
+- A few I left but have doubts about: CRAFTS=MEȘTEȘUGURI (in Romanian 'meșteșuguri' usually means the skills, not the objects), DEATH in Halloween skeletons (kids rule), and 'Pasca e un cozonac' in CHEESE.
+- Doru should check whether he likes the word FOOL=NEBUN and the FUNERAL card for kids.
+- I left some weaker cards alone for Doru to judge: SLOW ('The ball makes a slow trip down'), SWAHILI ('Every Kwanzaa word comes from Swahili') and SASH=EȘARFĂ, whose Romanian sentence keeps the English words 'Sweet Sixteen'.
+- I checked all 467 cards in holidays-08 and changed 19 (about 4%), written to /private/tmp/claude-501/s/571958447472/scratchpad/natex/out/holidays-08.w.jsonl.
+- I left some borderline pairs alone, for example WORSHIP=ADORARE and the WRESTLING card that says "players"; Doru may want to look at those.
+- I left a few borderline cards for you to decide: DAUGHTER IN LAW has no hyphen in its key, so the English example has none either; DIVORCE and COFFIN cover sad topics for kids; and CHICAGO, COLONEL and CONFERENCE only make sense if you know which real person they mean.
+- I left BEHEADED (Snagov) and ASSASSINATION (Michael the Brave) unchanged because the word itself is violent, so Doru may want to check them against the kids rule.
+- I left these alone, but Doru may want to check them for the kids rules: EXECUTION, GALLOWS, FUNERAL and FALL=CĂDERE are dark by nature, and ELDER=BĂTRÂN uses a brothers sentence, not the 'Mircea the Elder' sense in its definition.
+- I kept some heavy literary or historical words as they were (MURDER, MARTYR, PARALYSIS, NIGHT ATTACK, LOTTERY TICKET), since their sentences stay neutral, but Doru may want to check them against the kids rules.
+- Kept but worth a look: HUMOR=HUMOR#1 uses the old spelling 'humor' instead of 'umor' (the card's word, so left as is), and GRAVE, IMMURED, KILL and KIDNAPPED touch sad or scary themes that their words require.
+- Some sentences are sad or adult because of the card word itself, so I left them unchanged for Doru to judge: TIPSY (tipsy citizen in the play), WALLED IN (wife walled in, Manole ballad), WIDOW (lived alone), VICTIMS, and THREE old women 'come in the night'.
+- One borderline card I left alone: RESIDENCE/ROYALTY's 'membrii regalității' (ROYALTY=REGALITATE) reads a bit stiff but is acceptable.
+- The OKAPI fix assumes the articulated form 'okapiul'; Doru may want to confirm it.
+- Two cards need your eye: SEANCE=ȘEDINȚĂ, where the Romanian now says "ședință de spiritism", and SPICY=PICANT ("a bit spicy" wedding rhymes), which I left unchanged and may be borderline for kids.
+- For KEEN=AGER and LENS=CRISTALIN I kept the change from vultur (vulture) to acvilă (eagle) so learners see the right word, but Doru may want to confirm it, because Romanian speakers often say "vultur" for eagles in everyday talk.
+- I added nothing from the cards the writer left alone.
+- Doru should know that several unchanged cards (SERRATIONS, SHIELD) still start with "Its" without saying which animal; I left them alone as a matter of taste.
+- For Doru: AIR SACS and BLACK TIPS now say 'sula' for the gannet, which matches the pack, but 'sulă' also has a vulgar slang meaning in Romanian, so he may want to confirm that name is OK for kids.
+- Doru may want to check OWL 'huhuie', a rarer verb, and NAME, which now uses a cuckoo even though the card's topic is Kittiwakes.
+- Added: WHIMPER (the Romanian left out "owlet", now "puiul flămând de bufniță") and WET (the Romanian "Puiul nou" sounded odd).
+- For Doru to decide: in TUXEDO, VORACIOUS and WAREHOUSE the English names the species (Murres, Gannets, Kittiwakes) but the Romanian only says "aceste păsări / acești pescăruși".
+- I left these alone because the Romanian species names are obscure.
+- Doru may want to confirm 'aurmă' is the Romanian name he wants for murre.
+- Doru may want to check the new SORROW sentence: it uses the English magpie rhyme ("one for sorrow"), which Romanian children may not know.
+- Doru should know that NAPOLEON#1 names a real person, but the word itself is the name, so the card can't avoid it.
+- The 3 added fixes: SMELL (the Romanian "au un miros foarte bun" read as "they smell good"), SUCTION CUPS (the Romanian left out the beetle) and STRANGER (clumsy in both languages).
+- In the unchanged cards I saw only small taste-level points, such as "scanează nisipul după hrană" and "Masculii de balene cu cioc", and left them alone.
+- Nothing clearly wrong among the cards the writer left alone.
+- Two things for Doru to decide: ROCK=ROCĂ now uses a geologist scene and no longer matches its Rockfalls topic, and READING=CITIRE reads stiffly in Romanian but I left it, because the card word itself forces it.
+- SUDDEN now reads "There was a sudden noise, and the ground sank." This fits the sinkhole topic, but Doru may find it a bit dramatic for kids.
+- I kept 17 of the writer's changes as written, fixed 6, dropped 0 and added 1 the writer missed (MOREL: the Romanian left out "old", now "lângă bușteanul vechi").
+- The writer's changes all fall between ABORIGINAL and CANOPY, which is the whole batch (477 cards, A to CANOPY), so nothing was left out.
+- For Doru: NORMANDY dropped Monet because he is a real person, but the card's topic is still "Monet's garden".
+- Doru should know: for ROADSIDE I kept the writer's "la margine de drum".
+- The more everyday "pe marginea drumului" fails the word check, since the card's word is MARGINE DE DRUM, so he may want to look at that card's word himself.
+- I added fixes to 3 cards the writer left alone: HOOPS (EN 'sheet' vs RO 'folie'), LEANING (EN 'palm' vs RO 'cocotier') and LILAC (EN 'lilac flowers' sounds like the shrub, but the card means the colour).
+- Doru should look at two of the writer's choices: Monet's name was taken out of IMPRESSIONISM under the no-real-names rule even though the topic is "Monet's garden", and GRANADA's flag claim was swapped for "the city's symbol".
+- Doru should know that SERIES drops the name Monet (a real person) even though the topic is "Monet's garden".
+- Doru may want to check DEATH: 'ciuperca morții' (death cap) is a popular name, and the usual Romanian names are different.
+- INFLATABLE now uses a snow-tubing scene ("We slide down the snowy hill on an inflatable tube." / „Coborâm dealul înzăpezit pe un colac gonflabil."), because the writer's floating-on-water version left the card's Snow tubing topic.
+- Doru may want to look at FROST=BRUMĂ: brumă forms on grass, not on windows, so the card's 'Frosted windows' topic fits it poorly.
+- Two RO plant names to check: TEETH now uses „dioneei” for the flytrap, and VAST uses „iarbă-neagră” for heather.
+- Added NAME TAG: „Ajutor” on a badge reads as "Help!", so the new pair is "At my summer job, I wear a name tag." / "La slujba de vară port un ecuson." For Doru: the card MOTHS=MOLII uses "molii", which in everyday Romanian means clothes moths, while the porch-light scene is about night moths ("fluturi de noapte").
+- That is a word-pair question, so I left it out of this pass.
+- I found no clear problems in the cards the writer left alone.
+- No clear problems turned up in the cards the writer left alone.
+- I found no other clear problems in the cards the writer left alone.
+- Added: MASS LOSS (the Romanian left out "a little") and MEETING (the Romanian „noapte afară” is a calque and "night out" has the wrong sense).
+- Doru may want to look at PHARAOH (a burial and a dagger, borderline for the kids rules); I left it unchanged.
+- Two mild items I left alone: TETHERED's "sfoară rezistentă" and WILDERNESS's "bufnițele cântă".
+- None of the cards the writer left alone needed a fix.
+- One card for Doru to decide, left unchanged: BULLET=GLONȚ ("a silver bullet stops a werewolf") may be too scary or violent for kids.
+- I added no fixes of my own; one borderline card for Doru: STATIONARY reads a bit stiff in Romanian ("Autobuzul e staționar în stație.") but I left it alone.
+- For Doru: LUTETIUM's new example no longer says it is the last rare-earth metal, and OVERFLOW moved from the volcano's sides to the tray.
+- Possible issue for Doru, not changed: STAIRCASE=SCARĂ uses "staircase" for a block entrance, which is a Romanian-style meaning, not natural US English.
+- I found no new problems in the cards the writer left alone.
+- I left it as it is.
+- I skimmed all 436 cards and found nothing else that needed a fix; TREND "cea mai mare tendință" is a little stiff, but I left it alone.
+- I found no clear problems in the cards the writer left alone.
+- RETRY still has no quotes, so Doru may want one quoting rule for UI labels.
+- For Doru: HERO=EROU ("un erou cu chiftele") and HORN=CORN read oddly because of the word pairs themselves, so they need a decision on the pairs, not the sentences.
+- I didn't check that gender, so Doru may want to confirm it.
+- For Doru: I kept CANTONESE („Carnea de porc dulce-acrișoară") even though „porc dulce-acrișor" is the usual menu name, because „Porcul" on its own reads like the live animal.
+- I skimmed the cards the writer left alone and found no clear problems.
+- HANGOVER=MAHMUREALĂ is a borderline word for kids, but the sentence shows nobody drinking, so I left it.
+- Most of the writer's changes replace the calque „vine cu / vine în" (from "comes with / comes in") with „se servește"; this batch has a lot of them, so Doru may want to spot-check that pattern.
+- In the cards the writer left alone I found no clear problems, though CLOCK has a small mismatch ("bakers" vs „Concurenții"); I left it because it fits the contest scene.
+- Added: SPICE JARS, because the Romanian left out "bright".
+- For Doru: SHARING=ÎMPĂRȚIRE still uses 'de împărțit' instead of the noun ÎMPĂRȚIRE, and I left it because any fix sounded stiff.
+- Doru should know that the writer replaced 'rondea/rondeaua' with 'rondelă' for rice cakes (PLAIN, QUINOA), but 'rondea' is still used in sweets-01, sweets-03 and stories-07 (e.g.
+- Doru may want to check BET=PARIU ('I make a bet with Dad: the loser washes the dishes'): it is a playful family bet, so I left it, but the kids rule bans betting.
+- For Doru: VIGIL=PRIVEGHI (a night with candles to remember someone, which in Romanian is a wake for the dead) and VODKA (vodka in a lemon sorbet) are left unchanged but are borderline for the kids rules.
+- The cards the writer left alone show no clear problems.
+- I left the unchanged laundromat cards alone, but CHANGE „Ai mărunțiș pentru mașină?" and CARD „Mama plătește mașina cu cardul" use „mașină" for the washing machine, which a learner might take to mean a car.
+- Doru may want to look at those two.
+- I skimmed the cards the writer left alone and found no clear problem.
+- Doru should know two things.
+- Doru may also want to look at DECIBEL and DECIBELS, which use the same sentence, and at CHEMO, which touches a sad topic.
+- Doru should decide whether the pair BATIK=BATIC itself is wrong.
+- Fixed: NIECE (RO now „nepoatei un puzzle de ziua ei”) and ORTHODONTIC (EN "I have my orthodontic check-up on Friday." / RO „Am controlul ortodontic vineri.”).
+- Doru may want to look at three borderline originals I left as they are: LOOSE=LEJER („brațele se simt lejere” is odd because of the word pair), MOSQUITO („m-a pișcat de braț”) and OPERATION ("feels better" vs „mă doare mai puțin”).
+- Doru should know the validator flags any line containing the singular "dictionary"; DICTIONARY passes only because both sentences now use the plural.
+- Doru should know: TRICK=PĂCĂLEALĂ says "Simon" because of the game Simon Says; I left it, but it may need his call under the no-first-names rule.
+- One small thing for Doru to look at: in POLE=STÂLP, "bell" in the English sentence is "alarma" in the Romanian one.
+- I left it as it is.
+- Doru: CURVED now names the hanbok in both languages.
+- Doru should know that HONOR moves from the courtroom scene to carrying a flag at a parade, because the Romanian for "Your Honor" doesn't contain onoare.
+- In the unchanged cards I found nothing clear that needed fixing; Doru may want to look at SENDER, where the Romanian says "pe card" for a gift card.
+- Doru should know that PRANK uses 911 in English and 112 in Romanian on purpose, and I left it that way.
+- The other cards had no clear problems; the FUNERAL and FREEZING RAIN=POLEI cards are worth a quick look from Doru, but I left them unchanged.
+- Some cards may need Doru's call on tone: JAIL (a man spends the night in jail), MINES (old explosives) and NEST (a baby bird fell out of its nest).
+- I left all three unchanged.
+- Doru may want to check BASS ("cântă vocea de bas") and BORROW#2 ("împrumutăm o zece"), because school wording for these varies.
+- Doru may want to look at VIDEO=VIDEO, where the Romanian uses „videoclipul” instead of „video”.
+- Some job-topic cards show sad scenes (UNCONSCIOUS, VICTIM, WAR), but the words need them, so I left them alone.
+- Doru should know that „nervos” in Romanian usually means irritated rather than anxious, so this card pair may be worth a look outside this pass.
+- Fixed: INSCRIPTION (a plainer pair in both languages), ITINERARY (put luni before the object in RO), LEFTOVER (the writer's 'a small leftover of the cake' was unnatural, now 'The leftover cake is still on the plate' / 'Rămășița tortului e încă pe farfurie') and LOSS (RO 'deci' changed to 'așa că').
+- The 3 fixes: GAZE now reads "privirea fixată pe", GEYSER now reads "până la cer" with the English left as it was, and for GUIDE#2 I changed the English to match the Romanian "most beautiful places".
+- Added: ATTACK LINE, where the Romanian left out "must" („trebuie să sară").
+- I found no clear problems in the cards the writer left alone.
+- Doru may want to check whether PLUTĂ (a wooden raft) fits a blow-up rafting boat, and whether SILICONE=SILICON is right (Romanian normally says silicon for silicone material too, but the pairing is worth a glance).
+- Two things Doru should check: for POST, "near the hoop" / "lângă coș" is now on both sides so the meaning is clear, and for PEGGED OUT the English now says "I'm pegged out" to match the Romanian "am terminat".
+- Other batches handled the pronoun question differently, so Doru may want one rule for all batches.
+- Separately, STRANGLE (judo) is a sensitive word for kids, but its sentence is careful, so I left it for Doru to judge.
+- The 434 cards the writer left alone had no clear problems.
+- Doru may also want to check BLUNDER's "regina": Romanian chess usually calls the queen "damă".
+- DISLOCATE (escape artists dislocating a shoulder) may be borderline for the kids rules, so Doru may want to look at it.
+- For Doru: READY now uses the real Romanian hide-and-seek call, „Cine nu-i gata, îl iau cu lopata!”, instead of a word-for-word translation of "Ready or not, here I come!".
+- Left alone for Doru to decide: the Romanian sentence for CLOSED=ÎNCHIS ("călcâiele mele stau închise, lipite") reads awkwardly, and CORNER=COLȚ ("salută-ți colțul") follows the card's own definition of "colț" as the dancer next to you, which may need his call.
+- Doru should check WEIGHTS: I kept "zăngănesc" because the old "zăngăne" with a plural subject is wrong, but the verb's standard plural form is uncertain.
+- Doru should know that the three slime cards now say mâzgă instead of slime-ul, to match the deck's SLIME=MÂZGĂ word.
+- For Doru: ABBEY now avoids Handel's burial, and a few cards I left alone touch on sad or scary topics (BLIND: Bach went blind, BLOOD, ASSASSIN, BETRAYAL).
+- They seem to belong to those composer/opera topics, so I left them and Doru should confirm that's intended.
+- In the cards the writer left alone I found no clear errors, only small taste points (SMOOTH "fine și line", TEA "țopăie vesel"), which I did not change.
+- Fixed LIGHTING to „Cu iluminatul albastru, pe scenă pare noapte.” and LYRE to „Poeții greci cântau și se acompaniau la liră.” (English left as it was).
+- Doru should know that 6 cards had real people's names removed under the no-real-names rule (Beethoven, Liszt, Handel, the Strausses), even though their topics are named after those composers, so those examples are now more generic.
+- Doru should know that several cards name real composers (Vivaldi, Dvořák, Handel, Chopin, Enescu, Mozart, Grieg, Tchaikovsky).
+- They match the cards' topics, so I left them alone.
+- For Doru: TORTURE=TORTURĂ (Turandot) still has guards threatening torture, and the word itself breaks the no-violence kids rule, so whether it stays in the pack is his call; I left the sentence as it is.
+- For Doru: BANDAGE (the Van Gogh ear self-portrait) is unchanged, but he may want to look at it for the kids rules.
+- Doru may want to look at REVOLVER (a sheriff's gun in its holster) and REVENGE: I read both as within the kids rules and left them unchanged.
+- Doru may want to look at DEATH=MOARTE (Death riding beside the knight) and CURSE=BLESTEM (a tomb with a curse) against the "nothing scary" kids rule; I left both unchanged.
+- In the cards the writer left alone I found no clear problem; violent or grim words such as PISTOL, MUSKET, POISON and PLAGUE are used in mild historical or story settings that seem acceptable for kids, but Doru may want to look at them himself.
+- Nothing was added from the cards the writer left alone.
+- One more: SPIRAL#2's Romanian "stă deschis drept" (for "opens flat") sounds a bit odd, but I left it unchanged; Doru may want to look at it.
+- Doru should decide whether that pronoun-drop counts as a real fix across all batches, since the guide's stiff example hints it might.
+- The added card is LOYALTY: "unul față de altul" doesn't fit a group of musketeers, so it now reads "Loialitatea dintre muschetari nu se rupe niciodată." Some cards use a small form of the word (LOCK as lăcățel, KEY as cheiță), which may not highlight if the app needs the exact card word; I left them as they are.
+- Doru should know that several kept changes only remove the stiff Romanian opening pronoun (Ea/El), which the guide counts as stiff, and that SHOE and STEER now name the character (Cinderella, the witch) in both languages, which fits the story names already used in this batch.
+- "stewardess" in BLANKET is a bit dated in US English, but I left it.
+- Doru should know: WINNER, WRITER and VOLUNTEER now use a man or a masculine form so the Romanian matches the card word, and TWELVE has a new Mount Olympus scene because "doisprezece creioane" was wrong.
+- Fixed GRILLE=GRILĂ to „În grila din față au rămas prinse gâze.” Added HANDLEBAR=GHIDON: it said "driver"/„Șoferul” for a bike rider, so it now reads "I turn the handlebar to go left." / „Întorc ghidonul ca s-o iau la stânga.” This step only reviewed example sentences.
+- PUSH START keeps the writer's 'mă ajută cu o împingere la start', which is acceptable but still a little stiff; Doru may want to look at it.
+- Doru may want to check the BAR wording.
+- I didn't change STANDSTILL=STAGNARE, but its Romanian ("traficul a ajuns la stagnare") is stiff, and Doru may want to rethink the word choice itself.
+- Doru should know that the EXECUTION card (Place de la Concorde, death penalty) and the DEATH skeleton clock card touch the "nothing sad or scary" rule, but the words themselves cause it, so I left their examples alone.
+- I found nothing the writer missed in the cards they left alone.
+- Doru should know the CRAFTS=MEȘTEȘUGURI pair itself is shaky: in Romanian, 'meșteșuguri' means skills, not objects.
+- In the unchanged cards I found no clear problems; HARMONIUM says "cântă" twice, which is a bit awkward but not wrong, so I left it.
+- I found no clear problems in the cards the writer left unchanged.
+- This step only covered the example sentences, so that check is still to do.
+- Also seen but left alone: ALMS=POMANĂ (in Romanian, giving rice to monks is not quite "pomană") and BAYONET (a weapon in a kids' deck).
+- Doru may want to look at both.
+- I changed LADDER=SCARĂ so both sentences show a ladder laid over a crack in the ice, which is the card's meaning: "Alpiniștii trec peste crăpătura din gheață pe o scară lungă." I found no clear problems in the cards the writer left alone.
+- Doru may want to look at VANTAGE POINT=PUNCT DE VEDERE: in everyday Romanian it usually means "opinion".
+- I left MIST=NEGURĂ alone, but Doru may want to look at it: „negură” suggests thick, gloomy fog, which is an odd fit for spray from a waterfall.
+- Doru should know that Freetown's famous Cotton Tree fell in 2023, so the 'stands' scene was untrue and the card now uses its green hills.
+- FIGHT=LUPTĂ ('The crowd came to watch the fight') was left as is, but he may want to check it against the kids rule on violence.
+- Two smaller points for Doru: some foreign city names appear without the article, „Phenian are" and „Riad are", which I left alone; and RIFLE keeps Mozambique's flag with a rifle, which is factual but holds a weapon.
+- One for Doru to decide: SERBIAN=SÂRB uses "muzică sârbească" (from sârbesc), not a form of SÂRB.
+- "Muzică sârbă" would fix that, but I left the card unchanged.
+- Doru may want to look at a few borderline cards I left alone for the kids rules: AUTOPSY, BET (a Viking bet with a ring as the prize) and BETRAYAL.
+- PLUNDER=JAF ("The plunder of Inca gold filled Spanish ships") reads a little oddly in both languages, but the two sentences match, so I left it.
+- Doru may still want to look at EXECUTION (the queen's execution) and GALLOWS: the word itself brings the dark topic, but both sentences are mild.
+- I found no clear problems in the cards the writer left alone.
+- Kept 10, fixed 0, dropped 4 (SALT CELLAR, SALT, SPINDLE, SUM: the old versions were already fine, so these were taste-only changes), added 2 (SHOOT and SMOKESTACK, where the English left out the bow or the ship that the Romanian has).
+- For Doru: the original STAB=ÎNJUNGHIE example ("the senators stabbed their leader") is violent, which breaks the kids rules, but the word itself is violent, so I left it for him to decide.
+- Doru may want to look at HANGING=SPÂNZURARE ("a judge could order a hanging for stealing horses").
+- I left it for him to decide.
+- Small things I left alone: THINKER says "puzzles" in English but "ghicitori" (riddles) in Romanian, and WORD uses "glifă", which may be worth a check.
+- One thing for Doru to decide (I didn't change it): PEACH=PIERSICĂ is about the blossoms, and correct Romanian there is „flori de piersic” (the tree), not „piersică”, so the card's Romanian word doesn't match its example.
+- Doru may want to look at DAZZLE=ORBEȘTE: "orbește mulțimea" means "blinds the crowd" literally.
+- I left it unchanged.
+- Two leave-alone notes for Doru: VIGIL=PRIVEGHI means a wake for the dead (on purpose, Day of the Dead), and the TONGUE card features Krampus.
+- Doru should know the writer's changes all fall between A and C, though the batch has 456 cards running A to CAPERCAILLIE.
+- History words like BEHEADED and ASSASSINATION are left as they are because they are part of the pack's topics.
+- Doru should know that LITTLE KING now drops Avram Iancu's name because of the no-real-names rule, even though the card's definition is about him.
+- POCKET=BUZUNAR now uses "brâul lat" to match its brâu topic; Doru may want to check that a woven brâu having a coin pocket sounds right.
